@@ -15,6 +15,8 @@ That's it! You're ready to start writing some code 🚀
 
 **Note:** Emails are sent via Mailcatcher, the UI is available at `http://localhost:1080`
 
+**Note:** The dev server uses HTTPS with a local mkcert certificate by default. To run everything over plain HTTP instead, add `DEV_HTTPS=false` to `src/.env.local` and switch `applicationUrl` and `BASE_URL` in your `launchSettings.json` to `http://`.
+
 ## Changing analytics queries or schema
 
 Aptabase has two analytics backends and both must be kept in sync:
