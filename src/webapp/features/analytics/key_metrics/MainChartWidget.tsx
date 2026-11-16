@@ -7,6 +7,7 @@ import { useAtomValue } from "jotai";
 import { useEffect, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { dateFilterValuesAtom } from "../../../atoms/date-atoms";
+import { alignToPeriods, getPartialPeriods } from "../chart-periods";
 import { Granularity, periodicStats } from "../query";
 import { KeyMetrics } from "./KeyMetrics";
 import { MetricsChart } from "./MetricsChart";
@@ -19,6 +20,7 @@ type Props = {
 function TooltipContent(props: {
   granularity: Granularity;
   label: string;
+  isPartial: boolean;
   points: Array<{
     name: string;
     value: number;
@@ -33,6 +35,7 @@ function TooltipContent(props: {
           {point.value === 1 ? point.name.toLowerCase().slice(0, -1) : point.name.toLowerCase()}
         </p>
       ))}
+      {props.isPartial && <p className="text-center text-xs text-muted-foreground">Partial period</p>}
     </div>
   );
 }
@@ -47,14 +50,15 @@ export function MainChartWidget(props: Props) {
   const appVersion = searchParams.get("appVersion") || "";
   const eventName = searchParams.get("eventName") || "";
   const osName = searchParams.get("osName") || "";
+  const chartRange = alignToPeriods(startDateIso, endDateIso, granularity);
 
   const { isLoading, isError, data, refetch } = useQuery({
     queryKey: [
       "periodic-stats",
       buildMode,
       props.appId,
-      startDateIso,
-      endDateIso,
+      chartRange.startDateIso,
+      chartRange.endDateIso,
       countryCode,
       appVersion,
       eventName,
@@ -64,8 +68,8 @@ export function MainChartWidget(props: Props) {
       periodicStats({
         buildMode,
         appId: props.appId,
-        startDate: startDateIso,
-        endDate: endDateIso,
+        startDate: chartRange.startDateIso,
+        endDate: chartRange.endDateIso,
         granularity,
         countryCode,
         appVersion,
@@ -108,6 +112,7 @@ export function MainChartWidget(props: Props) {
     labels.push(x.period);
   });
   const total = sessions.reduce((a, b) => a + b, 0);
+  const partialPeriods = getPartialPeriods(labels, granularity);
 
   return (
     <>
@@ -117,16 +122,15 @@ export function MainChartWidget(props: Props) {
         activeMetric={keyMetricToShow}
         isError={isError}
         isLoading={isLoading}
-        // TODO: this should be set whenever our endDate is not Now - some delta (depending on granularity)
-        hasPartialData={false}
         users={users}
         sessions={sessions}
         events={events}
         granularity={granularity}
         labels={labels}
+        partialPeriods={partialPeriods}
         formatLabel={(label) => formatPeriod(granularity, label.toString())}
-        renderTooltip={({ label, points }) => (
-          <TooltipContent granularity={granularity} label={label} points={points} />
+        renderTooltip={({ label, points, isPartial }) => (
+          <TooltipContent granularity={granularity} label={label} points={points} isPartial={isPartial} />
         )}
         refetch={refetch}
       />

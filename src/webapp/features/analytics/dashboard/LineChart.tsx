@@ -10,11 +10,11 @@ type Dataset = {
   label: string;
   data: number[];
   color?: string;
-  hasPartialData?: boolean;
 };
 
 type TooltipDataPoint = {
   label: string;
+  isPartial: boolean;
   points: Array<{
     name: string;
     value: number;
@@ -23,6 +23,8 @@ type TooltipDataPoint = {
 
 type Props = {
   labels: string[];
+  // Periods the selected range only partially covers, drawn with a dashed line
+  partialPeriods?: boolean[];
   datasets: Dataset[];
   granularity: "hour" | "day" | "month";
   isEmpty?: boolean;
@@ -52,12 +54,8 @@ export function LineChart(props: Props) {
           data: dataset.data,
           borderColor: dataset.color ?? colors.primary,
           segment: {
-            borderDash: dataset.hasPartialData
-              ? (ctx) => {
-                  const total = dataset.data.length || 0;
-                  return total - 1 === ctx.p1DataIndex ? [4, 4] : [];
-                }
-              : [],
+            borderDash: (ctx) =>
+              props.partialPeriods?.[ctx.p0DataIndex] || props.partialPeriods?.[ctx.p1DataIndex] ? [4, 4] : [],
           },
           tension: 0.05,
           borderWidth: 2,
@@ -156,7 +154,7 @@ export function LineChart(props: Props) {
                 value: dataPoint.parsed.y ?? 0,
               }));
 
-              setTooltipDataPoint({ label, points });
+              setTooltipDataPoint({ label, points, isPartial: !!props.partialPeriods?.[dataPoint.dataIndex] });
 
               if (highlight && highlight.xMin !== dataPoint.dataIndex) {
                 highlight.display = true;

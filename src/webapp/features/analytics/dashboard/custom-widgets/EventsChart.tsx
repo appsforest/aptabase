@@ -11,6 +11,7 @@ export type EventSeries = {
 
 type TooltipDataPoint = {
   label: string;
+  isPartial: boolean;
   points: Array<{
     name: string;
     value: number;
@@ -18,8 +19,8 @@ type TooltipDataPoint = {
 };
 
 type Props = {
-  hasPartialData: boolean;
   labels: string[];
+  partialPeriods?: boolean[];
   series: EventSeries[];
   granularity: "hour" | "day" | "month";
   isEmpty?: boolean;
@@ -37,14 +38,14 @@ export function EventsChart(props: Props) {
     return props.series.map((event, index) => ({
       label: event.name,
       data: event.values,
-      hasPartialData: props.hasPartialData,
       color: colors.series[index],
     }));
-  }, [props.series, props.hasPartialData, colors.series]);
+  }, [props.series, colors.series]);
 
   return (
     <LineChart
       labels={props.labels}
+      partialPeriods={props.partialPeriods}
       datasets={datasets}
       granularity={props.granularity}
       isEmpty={props.isEmpty}

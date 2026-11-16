@@ -49,7 +49,7 @@ export function TeaserDashboardContainer(props: Props) {
             activeMetric="users"
             isError={false}
             isLoading={false}
-            hasPartialData={true}
+            partialPeriods={usersPerHour.map((_, i) => i === usersPerHour.length - 1)}
             users={[10, 30, 15, 25, 26, 28, 24, 32, 40, 50, 42, 30, 40, 24, 50, 40, 42, 39, 24, 20, 25, 30, 35, 23]}
             labels={usersPerHour.map((_, i) => i.toString())}
             sessions={[]}

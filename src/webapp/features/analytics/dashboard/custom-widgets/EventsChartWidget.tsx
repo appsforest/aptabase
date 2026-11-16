@@ -14,6 +14,7 @@ import {
   EventsChartWidgetConfig,
   SingleWidgetConfig,
 } from "../../../../atoms/widgets-atoms";
+import { alignToPeriods, getPartialPeriods } from "../../chart-periods";
 import { Granularity, periodicStats } from "../../query";
 import { EventsChart, EventSeries } from "./EventsChart";
 
@@ -30,6 +31,7 @@ type Props = {
 function TooltipContent(props: {
   granularity: Granularity;
   label: string;
+  isPartial: boolean;
   points: Array<{
     name: string;
     value: number;
@@ -44,6 +46,7 @@ function TooltipContent(props: {
           {point.value === 1 ? point.name.toLowerCase().slice(0, -1) : point.name.toLowerCase()}
         </p>
       ))}
+      {props.isPartial && <p className="text-center text-xs text-muted-foreground">Partial period</p>}
     </div>
   );
 }
@@ -65,6 +68,7 @@ export function EventsChartWidget(props: Props) {
 
   const eventsChartSeriesConfig: string[] = eventsChartWidgetConfig.properties?.selectedEventNames ?? [];
   const { startDateIso, endDateIso, granularity } = useAtomValue(dateFilterValuesAtom);
+  const chartRange = alignToPeriods(startDateIso, endDateIso, granularity);
 
   const [eventSeries, setEventSeries] = useState<EventSeries[]>([]);
 
@@ -104,8 +108,8 @@ export function EventsChartWidget(props: Props) {
       "periodic-stats",
       buildMode,
       props.appId,
-      startDateIso,
-      endDateIso,
+      chartRange.startDateIso,
+      chartRange.endDateIso,
       JSON.stringify(eventsChartSeriesConfig),
     ],
     queryFn: () =>
@@ -114,8 +118,8 @@ export function EventsChartWidget(props: Props) {
           periodicStats({
             buildMode,
             appId: props.appId,
-            startDate: startDateIso,
-            endDate: endDateIso,
+            startDate: chartRange.startDateIso,
+            endDate: chartRange.endDateIso,
             granularity,
             eventName,
           })
@@ -162,6 +166,7 @@ export function EventsChartWidget(props: Props) {
   );
 
   const labels = useMemo(() => (visibleData?.[0] ?? []).map((x) => x.period), [visibleData]);
+  const partialPeriods = getPartialPeriods(labels, granularity);
 
   if (!eventsChartWidgetConfig.isDefined) {
     return (
@@ -201,13 +206,13 @@ export function EventsChartWidget(props: Props) {
         isEmpty={total === 0}
         isError={isError}
         isLoading={isLoading}
-        hasPartialData={false}
         granularity={granularity}
         series={eventSeries}
         labels={labels}
+        partialPeriods={partialPeriods}
         formatLabel={(label) => formatPeriod(granularity, label.toString())}
-        renderTooltip={({ label, points }) => (
-          <TooltipContent granularity={granularity} label={label} points={points} />
+        renderTooltip={({ label, points, isPartial }) => (
+          <TooltipContent granularity={granularity} label={label} points={points} isPartial={isPartial} />
         )}
         refetch={refetch}
       />
