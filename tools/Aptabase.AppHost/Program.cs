@@ -3,7 +3,9 @@ var builder = DistributedApplication.CreateBuilder(args);
 var clickHouseUser = builder.AddParameter("ClickHouseUser");
 var clickHousePw = builder.AddParameter("ClickHousePassword");
 
+// Keep in sync with docker-compose.yml and CI; ClickHouse.Hosting defaults to an older image
 var clickhouse = builder.AddClickHouse("clickhouse", userName: clickHouseUser, password: clickHousePw, port: 8123)
+                    .WithImageTag("26.8.36.3")
                     .WithVolume("clickhousedev-data", "/var/lib/clickhouse")
                     .AddDatabase("clickhousedb", "default");
 
