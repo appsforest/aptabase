@@ -60,7 +60,7 @@ export function WorldMap(props: Props) {
 
         {props.points.map((point) => (
           <MapDataPoint
-            key={`${point.latitude}-${point.longitude}`}
+            key={`${point.countryCode}-${point.regionName}`}
             {...point}
             radius={calculateRadius(point.users, maxUsers)}
             onMouseEnter={setActiveCountry}

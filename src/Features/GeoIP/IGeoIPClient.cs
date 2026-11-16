@@ -39,16 +39,16 @@ public abstract class GeoIPClient
         _coordinates = coordinates;
     }
 
-    public (double, double) GetLatLng(string countryCode, string regionName)
+    // Returns null when the location is unknown. A region missing from coordinates.json falls back to
+    // the country's coordinates (the "" entry), so the point still lands on the right country.
+    public (double Latitude, double Longitude)? GetLatLng(string countryCode, string regionName)
     {
-        if (_coordinates.TryGetValue(countryCode, out var regions))
-        {
-            if (regions?.TryGetValue(regionName, out var coordinates) == true)
-            {
-                return (coordinates.Latitude, coordinates.Longitude);
-            }
-        }
+        if (!_coordinates.TryGetValue(countryCode, out var regions) || regions == null)
+            return null;
 
-        return (0, 0);
+        if (regions.TryGetValue(regionName, out var coordinates) || regions.TryGetValue("", out coordinates))
+            return (coordinates.Latitude, coordinates.Longitude);
+
+        return null;
     }
 }

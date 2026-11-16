@@ -602,6 +602,10 @@
       "lat": -12.7739761,
       "lng": 15.7468535
     },
+    "Cabinda": {
+      "lat": -5.5549,
+      "lng": 12.2108
+    },
     "": {
       "lat": -11.202692,
       "lng": 17.873887
@@ -695,6 +699,26 @@
     "Barda": {
       "lat": 40.3706555,
       "lng": 47.1378909
+    },
+    "Aghdash Rayon": {
+      "lat": 40.6576,
+      "lng": 47.4771
+    },
+    "Babek Rayon": {
+      "lat": 39.2079,
+      "lng": 45.4064
+    },
+    "Goygol Rayon": {
+      "lat": 40.5876,
+      "lng": 46.3231
+    },
+    "Hajigabul Rayon": {
+      "lat": 40.2618,
+      "lng": 48.8649
+    },
+    "Shabran": {
+      "lat": 41.2012,
+      "lng": 48.9871
     },
     "": {
       "lat": 40.143105,
@@ -899,6 +923,10 @@
     "As-Suwayda Governorate": {
       "lat": 32.7989156,
       "lng": 36.7819505
+    },
+    "Rif-dimashq": {
+      "lat": 33.5002,
+      "lng": 37.3827
     },
     "": {
       "lat": 34.802075,
@@ -1178,6 +1206,10 @@
       "lat": -0.7777854,
       "lng": 35.3356518
     },
+    "Makueni": {
+      "lat": -1.7813,
+      "lng": 37.6342
+    },
     "": {
       "lat": -0.023559,
       "lng": 37.906193
@@ -1195,6 +1227,10 @@
     "Western Province": {
       "lat": -2.07649,
       "lng": 29.3250347
+    },
+    "Southern Province": {
+      "lat": -2.2246,
+      "lng": 29.7909
     },
     "": {
       "lat": -1.940278,
@@ -1345,6 +1381,66 @@
     "Northern Region": {
       "lat": 2.8780034,
       "lng": 32.7181375
+    },
+    "Buikwe District": {
+      "lat": 0.343,
+      "lng": 33.1394
+    },
+    "Gulu District": {
+      "lat": 2.7701,
+      "lng": 32.3089
+    },
+    "Iganga District": {
+      "lat": 0.6102,
+      "lng": 33.4647
+    },
+    "Jinja District": {
+      "lat": 0.44092,
+      "lng": 33.20366
+    },
+    "Kampala District": {
+      "lat": 0.3209966,
+      "lng": 32.571396
+    },
+    "Kayunga District": {
+      "lat": 0.7079,
+      "lng": 33.0058
+    },
+    "Lira District": {
+      "lat": 2.2499,
+      "lng": 32.8999
+    },
+    "Luwero District": {
+      "lat": 0.8667,
+      "lng": 32.55
+    },
+    "Mbale District": {
+      "lat": 1.0821,
+      "lng": 34.175
+    },
+    "Mbarara District": {
+      "lat": -0.6047,
+      "lng": 30.6485
+    },
+    "Mpigi District": {
+      "lat": 0.3529,
+      "lng": 32.375
+    },
+    "Mukono District": {
+      "lat": 0.4076572,
+      "lng": 32.8229428
+    },
+    "Nakasongola District": {
+      "lat": 1.3047,
+      "lng": 32.4532
+    },
+    "Ntungamo District": {
+      "lat": -0.935,
+      "lng": 30.2881
+    },
+    "Wakiso District": {
+      "lat": 0.0950242,
+      "lng": 32.5043118
     },
     "": {
       "lat": 1.373333,
@@ -1720,6 +1816,206 @@
       "lat": 40.2644928,
       "lng": 24.2152731
     },
+    "Achaea": {
+      "lat": 38.2427161,
+      "lng": 21.7646173
+    },
+    "Aitoloakarnania": {
+      "lat": 38.6075334,
+      "lng": 21.4303403
+    },
+    "Arcadia": {
+      "lat": 37.4495165,
+      "lng": 22.3161069
+    },
+    "Argolida": {
+      "lat": 37.5763943,
+      "lng": 22.8130966
+    },
+    "Chalkidikí": {
+      "lat": 40.2613622,
+      "lng": 23.4030015
+    },
+    "Chania": {
+      "lat": 35.5123666,
+      "lng": 24.007994
+    },
+    "Chios": {
+      "lat": 38.3621675,
+      "lng": 26.1354137
+    },
+    "Corinthia": {
+      "lat": 37.9781446,
+      "lng": 22.7946058
+    },
+    "Dodecanese": {
+      "lat": 36.6418888,
+      "lng": 27.7520078
+    },
+    "Euboea": {
+      "lat": 38.4618659,
+      "lng": 23.6787872
+    },
+    "Evros": {
+      "lat": 40.9737992,
+      "lng": 26.025409
+    },
+    "Florina": {
+      "lat": 40.7469518,
+      "lng": 21.5245387
+    },
+    "Grevena": {
+      "lat": 40.0649557,
+      "lng": 21.5040802
+    },
+    "Heraklion Regional Unit": {
+      "lat": 35.3148522,
+      "lng": 25.1299378
+    },
+    "Ilia Prefecture": {
+      "lat": 37.736745,
+      "lng": 21.4286385
+    },
+    "Imathia": {
+      "lat": 40.528436,
+      "lng": 22.2890095
+    },
+    "Ioannina": {
+      "lat": 39.67268,
+      "lng": 20.8643833
+    },
+    "Kastoria": {
+      "lat": 40.5230458,
+      "lng": 21.2680848
+    },
+    "Kavala": {
+      "lat": 40.9189907,
+      "lng": 24.3931732
+    },
+    "Kefallonia Regional Unit": {
+      "lat": 38.1709923,
+      "lng": 20.50317
+    },
+    "Kozani": {
+      "lat": 40.3277706,
+      "lng": 21.7329898
+    },
+    "Laconia": {
+      "lat": 36.9783015,
+      "lng": 22.6268448
+    },
+    "Lasithi": {
+      "lat": 35.0939028,
+      "lng": 25.7852666
+    },
+    "Lefkada": {
+      "lat": 38.8292,
+      "lng": 20.6993
+    },
+    "Lesbos": {
+      "lat": 39.1811228,
+      "lng": 26.3584115
+    },
+    "Magnesia": {
+      "lat": 39.335767,
+      "lng": 23.0769105
+    },
+    "Messenia": {
+      "lat": 37.0223955,
+      "lng": 22.0109543
+    },
+    "Nomos Artas": {
+      "lat": 39.1619588,
+      "lng": 20.9947892
+    },
+    "Nomos Dramas": {
+      "lat": 41.148269,
+      "lng": 24.119204
+    },
+    "Nomos Evrytanias": {
+      "lat": 38.9215,
+      "lng": 21.7918
+    },
+    "Nomos Kardhitsas": {
+      "lat": 39.3811211,
+      "lng": 21.925319
+    },
+    "Nomos Kerkyras": {
+      "lat": 39.6320457,
+      "lng": 19.9150968
+    },
+    "Nomos Kilkis": {
+      "lat": 41.0320161,
+      "lng": 22.8485429
+    },
+    "Nomos Kykladon": {
+      "lat": 37.1566188,
+      "lng": 25.1627142
+    },
+    "Nomos Larisis": {
+      "lat": 39.645976,
+      "lng": 22.4101193
+    },
+    "Nomos Prevezis": {
+      "lat": 38.9744074,
+      "lng": 20.7346009
+    },
+    "Nomos Rodopis": {
+      "lat": 41.1135678,
+      "lng": 25.4038373
+    },
+    "Nomos Voiotias": {
+      "lat": 38.3916447,
+      "lng": 23.1269882
+    },
+    "Nomos Zakynthou": {
+      "lat": 37.7912173,
+      "lng": 20.8942147
+    },
+    "Pella": {
+      "lat": 40.7949798,
+      "lng": 22.0868979
+    },
+    "Phocis": {
+      "lat": 38.4406472,
+      "lng": 22.35169
+    },
+    "Phthiotis": {
+      "lat": 38.8477687,
+      "lng": 22.5488345
+    },
+    "Pieria": {
+      "lat": 40.2551734,
+      "lng": 22.5039769
+    },
+    "Rethymno": {
+      "lat": 35.3679,
+      "lng": 24.467
+    },
+    "Samos": {
+      "lat": 37.7693593,
+      "lng": 26.8590959
+    },
+    "Sérres": {
+      "lat": 41.0786776,
+      "lng": 23.5577585
+    },
+    "Thesprotia": {
+      "lat": 39.4998498,
+      "lng": 20.2887776
+    },
+    "Thessaloniki": {
+      "lat": 40.6416238,
+      "lng": 22.9375127
+    },
+    "Trikala": {
+      "lat": 39.5864384,
+      "lng": 21.7544293
+    },
+    "Xanthi": {
+      "lat": 41.1441,
+      "lng": 24.882
+    },
     "": {
       "lat": 39.074208,
       "lng": 21.824312
@@ -1827,6 +2123,58 @@
     "Quds Governorate": {
       "lat": 31.952162,
       "lng": 35.233154
+    },
+    "Al Quds": {
+      "lat": 31.7834,
+      "lng": 35.2373
+    },
+    "Bethlehem": {
+      "lat": 31.6927275,
+      "lng": 35.2212453
+    },
+    "Deir Al Balah": {
+      "lat": 31.4341014,
+      "lng": 34.3928982
+    },
+    "Gaza": {
+      "lat": 31.5019,
+      "lng": 34.4666
+    },
+    "Jenin": {
+      "lat": 32.4577138,
+      "lng": 35.3005655
+    },
+    "Jericho": {
+      "lat": 31.8704,
+      "lng": 35.4509
+    },
+    "Nablus": {
+      "lat": 32.2207,
+      "lng": 35.2542
+    },
+    "North Gaza": {
+      "lat": 31.5279,
+      "lng": 34.4714
+    },
+    "Qalqilya": {
+      "lat": 32.1866,
+      "lng": 34.9557
+    },
+    "Rafah": {
+      "lat": 31.2903,
+      "lng": 34.2364
+    },
+    "Ramallah": {
+      "lat": 31.9029758,
+      "lng": 35.2007085
+    },
+    "Salfit": {
+      "lat": 32.0774,
+      "lng": 35.1674
+    },
+    "Tulkarm": {
+      "lat": 32.3107,
+      "lng": 35.0217
     },
     "": {
       "lat": 31.952162,
@@ -3254,6 +3602,86 @@
       "lat": 57.3830775,
       "lng": 27.1889735
     },
+    "Aizkraukles novads": {
+      "lat": 56.6087439,
+      "lng": 25.3417558
+    },
+    "Aluksnes Novads": {
+      "lat": 57.4258,
+      "lng": 27.0571
+    },
+    "Balvu Novads": {
+      "lat": 57.1392973,
+      "lng": 27.2985374
+    },
+    "Bauskas Novads": {
+      "lat": 56.4680997,
+      "lng": 24.2343682
+    },
+    "Cesu Novads": {
+      "lat": 57.314937,
+      "lng": 25.2842788
+    },
+    "Dobeles novads": {
+      "lat": 56.6051418,
+      "lng": 23.2483173
+    },
+    "Gulbenes novads": {
+      "lat": 57.1837789,
+      "lng": 26.7354674
+    },
+    "Jelgavas novads": {
+      "lat": 56.6381194,
+      "lng": 23.7650408
+    },
+    "Kraslavas novads": {
+      "lat": 55.9475167,
+      "lng": 27.2614112
+    },
+    "Kuldigas novads": {
+      "lat": 56.9442046,
+      "lng": 21.9400191
+    },
+    "Limbazu novads": {
+      "lat": 57.5691268,
+      "lng": 24.7131099
+    },
+    "Ludzas novads": {
+      "lat": 56.5165293,
+      "lng": 27.7965462
+    },
+    "Rezeknes Novads": {
+      "lat": 56.3545,
+      "lng": 27.1642
+    },
+    "Ropazu Novads": {
+      "lat": 56.955857,
+      "lng": 24.3812569
+    },
+    "Salaspils Novads": {
+      "lat": 56.8591954,
+      "lng": 24.3451123
+    },
+    "Saulkrastu Novads": {
+      "lat": 57.26895,
+      "lng": 24.4050496
+    },
+    "Siguldas Novads": {
+      "lat": 57.1475386,
+      "lng": 24.7862177
+    },
+    "Smiltenes Novads": {
+      "lat": 57.4172416,
+      "lng": 25.8541093
+    },
+    "Tukuma novads": {
+      "lat": 57.003667,
+      "lng": 23.1420813
+    },
+    "Varaklanu Novads": {
+      "lat": 56.6193,
+      "lng": 26.7503
+    },
     "": {
       "lat": 56.879635,
       "lng": 24.603189
@@ -3320,6 +3748,266 @@
       "lat": 58.9239553,
       "lng": 22.5919468
     },
+    "Alutaguse vald": {
+      "lat": 59.1379,
+      "lng": 27.3839
+    },
+    "Anija vald": {
+      "lat": 59.3478618,
+      "lng": 25.3458814
+    },
+    "Elva vald": {
+      "lat": 58.2070792,
+      "lng": 26.389606
+    },
+    "Haapsalu linn": {
+      "lat": 58.9429,
+      "lng": 23.5269
+    },
+    "Haeaedemeeste vald": {
+      "lat": 58.2957,
+      "lng": 24.5744
+    },
+    "Haljala vald": {
+      "lat": 59.4344,
+      "lng": 26.2575
+    },
+    "Harku vald": {
+      "lat": 59.4221844,
+      "lng": 24.5183931
+    },
+    "Hiiumaa vald": {
+      "lat": 58.9862579,
+      "lng": 22.7875987
+    },
+    "Jaerva vald": {
+      "lat": 59.0097586,
+      "lng": 25.926075
+    },
+    "Jogeva vald": {
+      "lat": 58.7473,
+      "lng": 26.3866
+    },
+    "Johvi vald": {
+      "lat": 59.3577,
+      "lng": 27.4222
+    },
+    "Jõelähtme Parish": {
+      "lat": 59.4602,
+      "lng": 25.1021
+    },
+    "Kadrina vald": {
+      "lat": 59.4394,
+      "lng": 25.9742
+    },
+    "Kambja vald": {
+      "lat": 58.2502006,
+      "lng": 26.7081165
+    },
+    "Kanepi vald": {
+      "lat": 58.0983,
+      "lng": 26.6703
+    },
+    "Kehtna vald": {
+      "lat": 58.7753,
+      "lng": 24.8293
+    },
+    "Keila linn": {
+      "lat": 59.2982,
+      "lng": 24.4106
+    },
+    "Kiili vald": {
+      "lat": 59.3235632,
+      "lng": 24.8046537
+    },
+    "Kohila vald": {
+      "lat": 59.1712793,
+      "lng": 24.7838387
+    },
+    "Kohtla-Jaerve linn": {
+      "lat": 59.3981192,
+      "lng": 27.2684439
+    },
+    "Kose vald": {
+      "lat": 59.1872045,
+      "lng": 25.1444109
+    },
+    "Kuusalu vald": {
+      "lat": 59.47984,
+      "lng": 25.4214314
+    },
+    "Laeaene-Harju vald": {
+      "lat": 59.3428748,
+      "lng": 24.0983829
+    },
+    "Laeaene-Nigula vald": {
+      "lat": 58.9528,
+      "lng": 23.749
+    },
+    "Laeaeneranna vald": {
+      "lat": 58.6789,
+      "lng": 23.8495
+    },
+    "Loksa linn": {
+      "lat": 59.5797,
+      "lng": 25.7212
+    },
+    "Lueganuse vald": {
+      "lat": 59.3563064,
+      "lng": 26.982345
+    },
+    "Maardu linn": {
+      "lat": 59.4659,
+      "lng": 24.975
+    },
+    "Maerjamaa vald": {
+      "lat": 58.9063,
+      "lng": 24.4243
+    },
+    "Muhu vald": {
+      "lat": 58.6001,
+      "lng": 23.2485
+    },
+    "Mulgi vald": {
+      "lat": 58.1079,
+      "lng": 25.2747
+    },
+    "Mustvee vald": {
+      "lat": 58.8673774,
+      "lng": 26.9228313
+    },
+    "Narva linn": {
+      "lat": 59.3755,
+      "lng": 28.2032
+    },
+    "Paernu linn": {
+      "lat": 58.3891,
+      "lng": 24.4983
+    },
+    "Paide linn": {
+      "lat": 58.8915323,
+      "lng": 25.550223
+    },
+    "Pohja-Paernumaa vald": {
+      "lat": 58.6455,
+      "lng": 25.0446
+    },
+    "Pohja-Sakala vald": {
+      "lat": 58.5346,
+      "lng": 25.4691
+    },
+    "Poltsamaa vald": {
+      "lat": 58.6814549,
+      "lng": 25.9348266
+    },
+    "Põlva Parish": {
+      "lat": 58.0607,
+      "lng": 27.0628
+    },
+    "Raasiku vald": {
+      "lat": 59.3669712,
+      "lng": 25.1430552
+    },
+    "Rae vald": {
+      "lat": 59.3649471,
+      "lng": 24.9204299
+    },
+    "Rakvere linn": {
+      "lat": 59.3465,
+      "lng": 26.3566
+    },
+    "Rapla vald": {
+      "lat": 59.0032675,
+      "lng": 24.7801953
+    },
+    "Rouge vald": {
+      "lat": 57.7809,
+      "lng": 26.9068
+    },
+    "Saarde vald": {
+      "lat": 58.1465,
+      "lng": 24.9627
+    },
+    "Saaremaa vald": {
+      "lat": 58.2970112,
+      "lng": 22.4805868
+    },
+    "Saku vald": {
+      "lat": 59.3031,
+      "lng": 24.6531
+    },
+    "Saue vald": {
+      "lat": 59.3011665,
+      "lng": 24.5270875
+    },
+    "Sillamaee linn": {
+      "lat": 59.3966,
+      "lng": 27.7526
+    },
+    "Tallinn": {
+      "lat": 59.4376701,
+      "lng": 24.736259
+    },
+    "Tapa vald": {
+      "lat": 59.2463573,
+      "lng": 25.9907127
+    },
+    "Tartu linn": {
+      "lat": 58.3794,
+      "lng": 26.7322
+    },
+    "Tartu vald": {
+      "lat": 58.4894,
+      "lng": 26.3609
+    },
+    "Toila vald": {
+      "lat": 59.3753088,
+      "lng": 27.3853983
+    },
+    "Tori vald": {
+      "lat": 58.4176864,
+      "lng": 24.6149704
+    },
+    "Torva vald": {
+      "lat": 58.0433512,
+      "lng": 25.9196716
+    },
+    "Tueri vald": {
+      "lat": 58.8085,
+      "lng": 25.4404
+    },
+    "Vaeike-Maarja vald": {
+      "lat": 58.9728335,
+      "lng": 26.2594683
+    },
+    "Valga vald": {
+      "lat": 57.7706,
+      "lng": 26.0425
+    },
+    "Viimsi Parish": {
+      "lat": 59.5092484,
+      "lng": 24.8579815
+    },
+    "Viljandi linn": {
+      "lat": 58.3619,
+      "lng": 25.5897
+    },
+    "Viljandi vald": {
+      "lat": 58.3261997,
+      "lng": 25.6583791
+    },
+    "Vinni vald": {
+      "lat": 59.2812021,
+      "lng": 26.5766398
+    },
+    "Viru-Nigula vald": {
+      "lat": 59.4872454,
+      "lng": 26.6033651
+    },
+    "Voru linn": {
+      "lat": 57.8314,
+      "lng": 27.0228
+    },
     "": {
       "lat": 58.595272,
       "lng": 25.013607
@@ -3365,6 +4053,238 @@
     "Tauragė County": {
       "lat": 55.3072586,
       "lng": 22.357294
+    },
+    "Akmenė District Municipality": {
+      "lat": 56.254831,
+      "lng": 22.7726088
+    },
+    "Alytus City Municipality": {
+      "lat": 54.4028,
+      "lng": 24.0528
+    },
+    "Alytus District Municipality": {
+      "lat": 54.3085603,
+      "lng": 24.2068795
+    },
+    "Anykščiai District Municipality": {
+      "lat": 55.5273464,
+      "lng": 25.1031968
+    },
+    "Birštonas Municipality": {
+      "lat": 54.6135,
+      "lng": 24.0323
+    },
+    "Biržai District Municipality": {
+      "lat": 56.2431403,
+      "lng": 24.7539807
+    },
+    "Druskininkai Municipality": {
+      "lat": 54.0184483,
+      "lng": 23.9782165
+    },
+    "Elektrėnai Municipality": {
+      "lat": 54.7829428,
+      "lng": 24.6841983
+    },
+    "Ignalina District Municipality": {
+      "lat": 55.3488,
+      "lng": 26.1681
+    },
+    "Jonava District Municipality": {
+      "lat": 55.0958685,
+      "lng": 24.2971067
+    },
+    "Joniškis District Municipality": {
+      "lat": 56.2728003,
+      "lng": 23.5395074
+    },
+    "Jurbarkas District Municipality": {
+      "lat": 55.0842,
+      "lng": 22.7315
+    },
+    "Kaišiadorys District Municipality": {
+      "lat": 54.8501385,
+      "lng": 24.4557086
+    },
+    "Kalvarija Municipality": {
+      "lat": 54.4025,
+      "lng": 23.2317
+    },
+    "Kaunas District Municipality": {
+      "lat": 54.8910953,
+      "lng": 23.8762875
+    },
+    "Kazlu Ruda Municipality": {
+      "lat": 54.7498,
+      "lng": 23.4871
+    },
+    "Kelmė District Municipality": {
+      "lat": 55.62938,
+      "lng": 22.9272408
+    },
+    "Klaipėda City Municipality": {
+      "lat": 55.7365667,
+      "lng": 21.1064986
+    },
+    "Klaipėda District Municipality": {
+      "lat": 55.7304665,
+      "lng": 21.2450898
+    },
+    "Kretinga District Municipality": {
+      "lat": 55.8734867,
+      "lng": 21.2611163
+    },
+    "Kupiškis District Municipality": {
+      "lat": 55.7067788,
+      "lng": 24.8110274
+    },
+    "Kėdainiai District Municipality": {
+      "lat": 55.3100343,
+      "lng": 23.9412317
+    },
+    "Lazdijai District Municipality": {
+      "lat": 54.2285989,
+      "lng": 23.6001438
+    },
+    "Marijampole Municipality": {
+      "lat": 54.5692992,
+      "lng": 23.3501527
+    },
+    "Mažeikiai District Municipality": {
+      "lat": 56.3023884,
+      "lng": 22.3690312
+    },
+    "Molėtai District Municipality": {
+      "lat": 55.23,
+      "lng": 25.4203
+    },
+    "Neringa Municipality": {
+      "lat": 55.3496328,
+      "lng": 21.037925
+    },
+    "Pagėgiai Municipality": {
+      "lat": 55.1436,
+      "lng": 21.906
+    },
+    "Pakruojis District Municipality": {
+      "lat": 56.0119438,
+      "lng": 23.7675568
+    },
+    "Panevėžys City": {
+      "lat": 55.7371082,
+      "lng": 24.3544611
+    },
+    "Panevėžys District Municipality": {
+      "lat": 55.6804,
+      "lng": 24.1548
+    },
+    "Pasvalys District Municipality": {
+      "lat": 56.064,
+      "lng": 24.4051
+    },
+    "Plungė District Municipality": {
+      "lat": 55.9077757,
+      "lng": 21.8300791
+    },
+    "Prienai District Municipality": {
+      "lat": 54.6364,
+      "lng": 23.9542
+    },
+    "Radviliškis District Municipality": {
+      "lat": 55.7173804,
+      "lng": 23.5811623
+    },
+    "Raseiniai District Municipality": {
+      "lat": 55.3699403,
+      "lng": 23.1055017
+    },
+    "Rietavas Municipality": {
+      "lat": 55.7201,
+      "lng": 21.9372
+    },
+    "Rokiškis District Municipality": {
+      "lat": 55.9701,
+      "lng": 25.573
+    },
+    "Skuodas District Municipality": {
+      "lat": 56.2690757,
+      "lng": 21.5818909
+    },
+    "Tauragė District Municipality": {
+      "lat": 55.2329,
+      "lng": 22.2603
+    },
+    "Telšiai District Municipality": {
+      "lat": 55.9682084,
+      "lng": 22.2529657
+    },
+    "Trakai District Municipality": {
+      "lat": 54.64525,
+      "lng": 25.0277252
+    },
+    "Ukmergė District Municipality": {
+      "lat": 55.2539198,
+      "lng": 24.7859242
+    },
+    "Utena District Municipality": {
+      "lat": 55.5013278,
+      "lng": 25.5962074
+    },
+    "Varėna District Municipality": {
+      "lat": 54.2214657,
+      "lng": 24.5462828
+    },
+    "Vilkaviskis District Municipality": {
+      "lat": 54.647112,
+      "lng": 22.978306
+    },
+    "Vilnius City Municipality": {
+      "lat": 54.6950989,
+      "lng": 25.2920437
+    },
+    "Vilnius District Municipality": {
+      "lat": 54.7247464,
+      "lng": 25.3096038
+    },
+    "Visaginas Municipality": {
+      "lat": 55.5995,
+      "lng": 26.4104
+    },
+    "Zarasai District Municipality": {
+      "lat": 55.7308049,
+      "lng": 26.1280496
+    },
+    "Šakiai District Municipality": {
+      "lat": 54.9917067,
+      "lng": 23.0374683
+    },
+    "Šalčininkai District Municipality": {
+      "lat": 54.294331,
+      "lng": 25.4465592
+    },
+    "Šiauliai City Municipality": {
+      "lat": 55.9320016,
+      "lng": 23.3284498
+    },
+    "Šiauliai District Municipality": {
+      "lat": 55.923655,
+      "lng": 23.1293158
+    },
+    "Šilalė District Municipality": {
+      "lat": 55.4974621,
+      "lng": 22.2042592
+    },
+    "Šilutė District Municipality": {
+      "lat": 55.362667,
+      "lng": 21.4920964
+    },
+    "Širvintos District Municipality": {
+      "lat": 55.049,
+      "lng": 24.9501
+    },
+    "Švenčionys District Municipality": {
+      "lat": 55.1418451,
+      "lng": 26.0160436
     },
     "": {
       "lat": 55.169438,
@@ -3921,6 +4841,10 @@
     "Municipiul Balti": {
       "lat": 47.7778898,
       "lng": 27.9087841
+    },
+    "Donduşeni": {
+      "lat": 48.2204,
+      "lng": 27.586
     },
     "": {
       "lat": 47.411631,
@@ -4914,6 +5838,34 @@
       "lat": 44.5925314,
       "lng": 19.5082246
     },
+    "Central Banat": {
+      "lat": 45.4026495,
+      "lng": 20.3811886
+    },
+    "North Banat": {
+      "lat": 45.8411762,
+      "lng": 20.2005829
+    },
+    "North Bačka": {
+      "lat": 46.0414039,
+      "lng": 19.6575315
+    },
+    "South Backa": {
+      "lat": 45.2865224,
+      "lng": 19.8204728
+    },
+    "South Banat": {
+      "lat": 44.9346495,
+      "lng": 20.9495571
+    },
+    "Srem": {
+      "lat": 45.0188412,
+      "lng": 19.8225675
+    },
+    "West Bačka": {
+      "lat": 45.6927256,
+      "lng": 19.2459371
+    },
     "": {
       "lat": 44.016521,
       "lng": 21.005859
@@ -5112,6 +6064,10 @@
       "lat": -20.1457125,
       "lng": 28.5873388
     },
+    "Mashonaland Central": {
+      "lat": -17.2971,
+      "lng": 31.3265
+    },
     "": {
       "lat": -19.015438,
       "lng": 29.154857
@@ -5147,6 +6103,22 @@
     "Southern Region": {
       "lat": -15.4201189,
       "lng": 35.0388164
+    },
+    "Blantyre District": {
+      "lat": -15.7903973,
+      "lng": 35.0035444
+    },
+    "Lilongwe District": {
+      "lat": -13.9669,
+      "lng": 33.7873
+    },
+    "Mchinji District": {
+      "lat": -13.6667,
+      "lng": 33.3
+    },
+    "Mzimba District": {
+      "lat": -11.4656,
+      "lng": 34.0207
     },
     "": {
       "lat": -13.254308,
@@ -5856,6 +6828,238 @@
       "lat": 22.3811131,
       "lng": 90.3371889
     },
+    "Bagerhat": {
+      "lat": 22.622009,
+      "lng": 89.6813262
+    },
+    "Barguna": {
+      "lat": 22.3135,
+      "lng": 90.1031
+    },
+    "Barisal District": {
+      "lat": 22.7413,
+      "lng": 90.4357
+    },
+    "Bhola": {
+      "lat": 22.4654016,
+      "lng": 90.7158469
+    },
+    "Bogra": {
+      "lat": 24.8013435,
+      "lng": 89.3267792
+    },
+    "Brahmanbaria": {
+      "lat": 23.952495,
+      "lng": 91.0793098
+    },
+    "Chandpur": {
+      "lat": 23.3085341,
+      "lng": 90.844488
+    },
+    "Chapai Nababganj": {
+      "lat": 24.6736751,
+      "lng": 88.2950734
+    },
+    "Comilla": {
+      "lat": 23.4106033,
+      "lng": 91.0628024
+    },
+    "Cox's Bazar": {
+      "lat": 21.4046547,
+      "lng": 92.0665596
+    },
+    "Dhaka": {
+      "lat": 23.7505711,
+      "lng": 90.403226
+    },
+    "Dinajpur": {
+      "lat": 25.6596957,
+      "lng": 88.6334527
+    },
+    "Faridpur": {
+      "lat": 23.6061,
+      "lng": 89.8406
+    },
+    "Feni": {
+      "lat": 22.9505,
+      "lng": 91.4608
+    },
+    "Gazipur": {
+      "lat": 23.8450223,
+      "lng": 90.3813369
+    },
+    "Gopalganj": {
+      "lat": 23.1432008,
+      "lng": 89.8501473
+    },
+    "Habiganj": {
+      "lat": 24.3430271,
+      "lng": 91.4369505
+    },
+    "Jamalpur": {
+      "lat": 24.9844548,
+      "lng": 89.9035349
+    },
+    "Jessore": {
+      "lat": 23.1509355,
+      "lng": 89.2242862
+    },
+    "Jhalokati": {
+      "lat": 22.6405,
+      "lng": 90.2736
+    },
+    "Jhenaidah": {
+      "lat": 23.522241,
+      "lng": 89.1038787
+    },
+    "Joypurhat": {
+      "lat": 25.0573209,
+      "lng": 89.0887882
+    },
+    "Khagrachhari": {
+      "lat": 23.0093,
+      "lng": 92.0172
+    },
+    "Khulna": {
+      "lat": 22.8032988,
+      "lng": 89.5460156
+    },
+    "Kishoregonj": {
+      "lat": 24.3719375,
+      "lng": 90.8087009
+    },
+    "Kurigram": {
+      "lat": 25.9647552,
+      "lng": 89.6401047
+    },
+    "Kushtia": {
+      "lat": 23.9389719,
+      "lng": 89.0296156
+    },
+    "Lakshmipur": {
+      "lat": 22.9640032,
+      "lng": 90.8417376
+    },
+    "Lalmonirhat District": {
+      "lat": 25.9576906,
+      "lng": 89.3818455
+    },
+    "Madaripur": {
+      "lat": 23.2224219,
+      "lng": 90.0447005
+    },
+    "Magura": {
+      "lat": 23.3807,
+      "lng": 89.4573
+    },
+    "Manikganj": {
+      "lat": 23.8438,
+      "lng": 89.8667
+    },
+    "Meherpur": {
+      "lat": 23.7411,
+      "lng": 88.6827
+    },
+    "Munshiganj": {
+      "lat": 23.5093788,
+      "lng": 90.4162871
+    },
+    "Mymensingh": {
+      "lat": 24.7255183,
+      "lng": 90.5203397
+    },
+    "Naogaon": {
+      "lat": 24.9255894,
+      "lng": 88.8296865
+    },
+    "Narail": {
+      "lat": 23.1213201,
+      "lng": 89.6360587
+    },
+    "Narayanganj": {
+      "lat": 23.686985,
+      "lng": 90.5206363
+    },
+    "Narsingdi": {
+      "lat": 23.9511882,
+      "lng": 90.6999975
+    },
+    "Natore": {
+      "lat": 24.3439235,
+      "lng": 88.965266
+    },
+    "Netrakona": {
+      "lat": 24.833512,
+      "lng": 90.7995969
+    },
+    "Nilphamari": {
+      "lat": 25.9668729,
+      "lng": 88.874058
+    },
+    "Noakhali": {
+      "lat": 22.8548771,
+      "lng": 91.1304465
+    },
+    "Pabna": {
+      "lat": 24.0611819,
+      "lng": 89.27397
+    },
+    "Panchagarh": {
+      "lat": 26.3209338,
+      "lng": 88.563027
+    },
+    "Pirojpur": {
+      "lat": 22.3245505,
+      "lng": 89.9465534
+    },
+    "Rajbari": {
+      "lat": 23.6938,
+      "lng": 89.7089
+    },
+    "Rajshahi": {
+      "lat": 24.3801702,
+      "lng": 88.6284462
+    },
+    "Rangamati": {
+      "lat": 22.6655,
+      "lng": 92.1743
+    },
+    "Rangpur": {
+      "lat": 25.6519611,
+      "lng": 89.2829384
+    },
+    "Satkhira": {
+      "lat": 22.6563751,
+      "lng": 89.1600986
+    },
+    "Shariatpur": {
+      "lat": 23.2891661,
+      "lng": 90.358839
+    },
+    "Sherpur": {
+      "lat": 25.1113913,
+      "lng": 90.100649
+    },
+    "Sirajganj": {
+      "lat": 24.4503511,
+      "lng": 89.6580583
+    },
+    "Sunamganj": {
+      "lat": 24.9060471,
+      "lng": 91.5131801
+    },
+    "Sylhet": {
+      "lat": 24.9315308,
+      "lng": 91.8736115
+    },
+    "Tangail": {
+      "lat": 24.3091575,
+      "lng": 90.0093475
+    },
+    "Thakurgaon": {
+      "lat": 25.8829068,
+      "lng": 88.3985652
+    },
     "": {
       "lat": 23.684994,
       "lng": 90.356331
@@ -6143,6 +7347,94 @@
     "Eastern Province": {
       "lat": 7.7853051,
       "lng": 81.42789839999999
+    },
+    "Ampara District": {
+      "lat": 7.4083,
+      "lng": 81.6333
+    },
+    "Anuradhapura District": {
+      "lat": 8.1321074,
+      "lng": 80.4811513
+    },
+    "Badulla District": {
+      "lat": 6.8177251,
+      "lng": 80.9803245
+    },
+    "Batticaloa District": {
+      "lat": 7.7117,
+      "lng": 81.6886
+    },
+    "Colombo District": {
+      "lat": 6.9038948,
+      "lng": 79.871109
+    },
+    "Galle District": {
+      "lat": 6.2240426,
+      "lng": 80.1277022
+    },
+    "Gampaha District": {
+      "lat": 7.0744761,
+      "lng": 79.9474104
+    },
+    "Hambantota District": {
+      "lat": 6.1067786,
+      "lng": 80.8614658
+    },
+    "Jaffna District": {
+      "lat": 9.8147,
+      "lng": 80.162
+    },
+    "Kalutara District": {
+      "lat": 6.6613583,
+      "lng": 79.9842738
+    },
+    "Kandy District": {
+      "lat": 7.2779313,
+      "lng": 80.5759854
+    },
+    "Kegalle District": {
+      "lat": 7.2469105,
+      "lng": 80.3539841
+    },
+    "Kurunegala District": {
+      "lat": 7.5709647,
+      "lng": 80.2192624
+    },
+    "Matale District": {
+      "lat": 7.6440758,
+      "lng": 80.6799554
+    },
+    "Matara District": {
+      "lat": 5.9942516,
+      "lng": 80.5359117
+    },
+    "Moneragala District": {
+      "lat": 6.8909385,
+      "lng": 81.248889
+    },
+    "Nuwara Eliya District": {
+      "lat": 6.96401,
+      "lng": 80.7209033
+    },
+    "Polonnaruwa District": {
+      "lat": 7.9375315,
+      "lng": 80.9408105
+    },
+    "Puttalam District": {
+      "lat": 7.401031,
+      "lng": 79.8327209
+    },
+    "Ratnapura District": {
+      "lat": 6.6803766,
+      "lng": 80.4771869
+    },
+    "Trincomalee District": {
+      "lat": 8.4989,
+      "lng": 81.1766
+    },
+    "Vavuniya District": {
+      "lat": 8.7526,
+      "lng": 80.4904
     },
     "": {
       "lat": 7.873054,
@@ -7404,6 +8696,306 @@
       "lat": 7.190708,
       "lng": 125.455341
     },
+    "Bohol": {
+      "lat": 9.7270755,
+      "lng": 123.9168317
+    },
+    "Capiz": {
+      "lat": 11.5169687,
+      "lng": 122.7154339
+    },
+    "Davao de Oro": {
+      "lat": 7.5766714,
+      "lng": 125.9807355
+    },
+    "Davao del Norte": {
+      "lat": 7.4136495,
+      "lng": 125.7748557
+    },
+    "Dinagat Islands": {
+      "lat": 10.18,
+      "lng": 125.5683
+    },
+    "Eastern Samar": {
+      "lat": 11.3632012,
+      "lng": 125.4088275
+    },
+    "Kalinga": {
+      "lat": 17.5211944,
+      "lng": 121.2824579
+    },
+    "Mountain Province": {
+      "lat": 17.1295205,
+      "lng": 121.1707794
+    },
+    "Occidental Mindoro": {
+      "lat": 12.4903541,
+      "lng": 121.026297
+    },
+    "Oriental Mindoro": {
+      "lat": 13.1833833,
+      "lng": 121.3329735
+    },
+    "Province of  Zamboanga del Sur": {
+      "lat": 7.4859268,
+      "lng": 122.5574304
+    },
+    "Province of Abra": {
+      "lat": 17.5861754,
+      "lng": 120.6144994
+    },
+    "Province of Agusan del Norte": {
+      "lat": 8.9534702,
+      "lng": 125.532279
+    },
+    "Province of Agusan del Sur": {
+      "lat": 8.7076913,
+      "lng": 125.7880087
+    },
+    "Province of Aklan": {
+      "lat": 11.7049268,
+      "lng": 122.2811024
+    },
+    "Province of Albay": {
+      "lat": 13.169037,
+      "lng": 123.7165007
+    },
+    "Province of Antique": {
+      "lat": 11.010161,
+      "lng": 122.0010205
+    },
+    "Province of Aurora": {
+      "lat": 15.7691489,
+      "lng": 121.5229618
+    },
+    "Province of Basilan": {
+      "lat": 6.7066,
+      "lng": 121.9682
+    },
+    "Province of Bataan": {
+      "lat": 14.6796201,
+      "lng": 120.5116299
+    },
+    "Province of Batangas": {
+      "lat": 13.9024137,
+      "lng": 121.0065958
+    },
+    "Province of Benguet": {
+      "lat": 16.4167551,
+      "lng": 120.5933242
+    },
+    "Province of Bukidnon": {
+      "lat": 7.9272709,
+      "lng": 125.0455426
+    },
+    "Province of Bulacan": {
+      "lat": 14.8264747,
+      "lng": 120.9376568
+    },
+    "Province of Cagayan": {
+      "lat": 17.7063113,
+      "lng": 121.7194343
+    },
+    "Province of Camarines Norte": {
+      "lat": 14.1615342,
+      "lng": 122.8924036
+    },
+    "Province of Camarines Sur": {
+      "lat": 13.5687984,
+      "lng": 123.2699817
+    },
+    "Province of Camiguin": {
+      "lat": 9.2558,
+      "lng": 124.7195
+    },
+    "Province of Catanduanes": {
+      "lat": 13.6209483,
+      "lng": 124.3152448
+    },
+    "Province of Cavite": {
+      "lat": 14.3926778,
+      "lng": 120.9268317
+    },
+    "Province of Cebu": {
+      "lat": 10.3352381,
+      "lng": 123.8998058
+    },
+    "Province of Cotabato": {
+      "lat": 7.0870246,
+      "lng": 124.8673548
+    },
+    "Province of Davao Oriental": {
+      "lat": 7.3098535,
+      "lng": 125.834889
+    },
+    "Province of Davao del Sur": {
+      "lat": 7.0530209,
+      "lng": 125.5956503
+    },
+    "Province of Guimaras": {
+      "lat": 10.6574,
+      "lng": 122.59
+    },
+    "Province of Ilocos Norte": {
+      "lat": 18.1388731,
+      "lng": 120.6188923
+    },
+    "Province of Ilocos Sur": {
+      "lat": 17.4872477,
+      "lng": 120.4296789
+    },
+    "Province of Iloilo": {
+      "lat": 10.8216651,
+      "lng": 122.5254037
+    },
+    "Province of Isabela": {
+      "lat": 16.9413884,
+      "lng": 121.7585027
+    },
+    "Province of La Union": {
+      "lat": 16.5337301,
+      "lng": 120.3725639
+    },
+    "Province of Laguna": {
+      "lat": 14.26111,
+      "lng": 121.202845
+    },
+    "Province of Lanao del Norte": {
+      "lat": 8.2003158,
+      "lng": 124.2666886
+    },
+    "Province of Lanao del Sur": {
+      "lat": 7.9959,
+      "lng": 124.2897
+    },
+    "Province of Leyte": {
+      "lat": 11.0434809,
+      "lng": 124.8202688
+    },
+    "Province of Maguindanao": {
+      "lat": 7.1467671,
+      "lng": 124.4634914
+    },
+    "Province of Marinduque": {
+      "lat": 13.4130139,
+      "lng": 121.9376981
+    },
+    "Province of Masbate": {
+      "lat": 12.3297562,
+      "lng": 123.6458287
+    },
+    "Province of Misamis Occidental": {
+      "lat": 8.2686225,
+      "lng": 123.8112422
+    },
+    "Province of Misamis Oriental": {
+      "lat": 8.5289789,
+      "lng": 124.628232
+    },
+    "Province of Negros Occidental": {
+      "lat": 10.6063388,
+      "lng": 122.9532202
+    },
+    "Province of Negros Oriental": {
+      "lat": 9.4784874,
+      "lng": 123.2077144
+    },
+    "Province of Nueva Ecija": {
+      "lat": 15.5725626,
+      "lng": 121.0155436
+    },
+    "Province of Nueva Vizcaya": {
+      "lat": 16.4446059,
+      "lng": 121.1466487
+    },
+    "Province of Palawan": {
+      "lat": 9.615444,
+      "lng": 118.5753146
+    },
+    "Province of Pampanga": {
+      "lat": 15.0996217,
+      "lng": 120.6231236
+    },
+    "Province of Pangasinan": {
+      "lat": 16.0024526,
+      "lng": 120.402687
+    },
+    "Province of Quirino": {
+      "lat": 16.5019607,
+      "lng": 121.5719816
+    },
+    "Province of Rizal": {
+      "lat": 14.5567189,
+      "lng": 121.1150212
+    },
+    "Province of Romblon": {
+      "lat": 12.5483687,
+      "lng": 122.2222749
+    },
+    "Province of Samar": {
+      "lat": 12.057344,
+      "lng": 124.6131296
+    },
+    "Province of Sarangani": {
+      "lat": 6.0256063,
+      "lng": 124.9583558
+    },
+    "Province of Siquijor": {
+      "lat": 9.2206548,
+      "lng": 123.5694254
+    },
+    "Province of Sorsogon": {
+      "lat": 12.987989,
+      "lng": 123.9241231
+    },
+    "Province of South Cotabato": {
+      "lat": 6.2454521,
+      "lng": 125.0426514
+    },
+    "Province of Sultan Kudarat": {
+      "lat": 6.6573256,
+      "lng": 124.6419012
+    },
+    "Province of Sulu": {
+      "lat": 6.0566,
+      "lng": 120.9964
+    },
+    "Province of Surigao del Norte": {
+      "lat": 9.7476764,
+      "lng": 125.5201662
+    },
+    "Province of Surigao del Sur": {
+      "lat": 8.5578086,
+      "lng": 126.208047
+    },
+    "Province of Tarlac": {
+      "lat": 15.4963673,
+      "lng": 120.58657
+    },
+    "Province of Tawi-Tawi": {
+      "lat": 5.0388,
+      "lng": 119.7347
+    },
+    "Province of Zambales": {
+      "lat": 14.8970086,
+      "lng": 120.237179
+    },
+    "Province of Zamboanga Sibugay": {
+      "lat": 7.7378835,
+      "lng": 122.6461174
+    },
+    "Province of Zamboanga del Norte": {
+      "lat": 8.5175023,
+      "lng": 123.2270083
+    },
+    "Quezon": {
+      "lat": 14.0046272,
+      "lng": 121.6358954
+    },
+    "Southern Leyte": {
+      "lat": 10.236656,
+      "lng": 124.9386545
+    },
     "": {
       "lat": 12.879721,
       "lng": 121.774017
@@ -7869,6 +9461,10 @@
     "Aomori": {
       "lat": 40.8222197,
       "lng": 140.7473524
+    },
+    "Fukushima-ken": {
+      "lat": 37.4942903,
+      "lng": 140.3928235
     },
     "": {
       "lat": 36.204824,
@@ -8360,6 +9956,18 @@
       "lat": -12.5025069,
       "lng": 177.0724164
     },
+    "Ba Province": {
+      "lat": -17.7996,
+      "lng": 177.4159
+    },
+    "Rewa Province": {
+      "lat": -18.1333,
+      "lng": 178.4167
+    },
+    "Serua Province": {
+      "lat": -18.2211,
+      "lng": 178.1623
+    },
     "": {
       "lat": -16.578193,
       "lng": 179.414413
@@ -8397,6 +10005,10 @@
     "West Region": {
       "lat": 5.4638158,
       "lng": 10.8000051
+    },
+    "East": {
+      "lat": 4.5869,
+      "lng": 13.6832
     },
     "": {
       "lat": 7.369722,
@@ -9028,6 +10640,58 @@
       "lat": 10.4072992,
       "lng": -4.5624426
     },
+    "Bam Province": {
+      "lat": 13.3286,
+      "lng": -1.5365
+    },
+    "Bazega Province": {
+      "lat": 12.0655,
+      "lng": -1.3438
+    },
+    "Bougouriba Province": {
+      "lat": 10.9648,
+      "lng": -3.2528
+    },
+    "Comoé Province": {
+      "lat": 10.6332,
+      "lng": -4.7708
+    },
+    "Houet Province": {
+      "lat": 11.1821,
+      "lng": -4.297
+    },
+    "Kadiogo Province": {
+      "lat": 12.3729,
+      "lng": -1.5264
+    },
+    "Kénédougou Province": {
+      "lat": 11.4402,
+      "lng": -5.1554
+    },
+    "Oubritenga": {
+      "lat": 12.5797,
+      "lng": -1.2953
+    },
+    "Province du Boulgou": {
+      "lat": 11.7772,
+      "lng": -0.3727
+    },
+    "Province du Mouhoun": {
+      "lat": 12.4656,
+      "lng": -3.4701
+    },
+    "Séno Province": {
+      "lat": 14.027,
+      "lng": -0.0371
+    },
+    "Tapoa Province": {
+      "lat": 12.0773,
+      "lng": 1.7933
+    },
+    "Yatenga Province": {
+      "lat": 13.5796,
+      "lng": -2.4162
+    },
     "": {
       "lat": 12.238333,
       "lng": -1.561593
@@ -9364,6 +11028,30 @@
       "lat": 10.120923,
       "lng": -9.5450974
     },
+    "Dubreka": {
+      "lat": 9.7935,
+      "lng": -13.5292
+    },
+    "Labe": {
+      "lat": 11.4167,
+      "lng": -12.1333
+    },
+    "Mamou": {
+      "lat": 10.6337,
+      "lng": -11.8359
+    },
+    "Nzerekore": {
+      "lat": 7.7434,
+      "lng": -8.8211
+    },
+    "Préfecture  Kissidougou": {
+      "lat": 9.184,
+      "lng": -10.104
+    },
+    "Préfecture de Fria": {
+      "lat": 10.3639,
+      "lng": -13.5711
+    },
     "": {
       "lat": 9.945587,
       "lng": -9.696645
@@ -9501,6 +11189,258 @@
     "Guelmim-Oued Noun": {
       "lat": 28.4844281,
       "lng": -10.0807298
+    },
+    "Agadir-Ida-ou-Tnan": {
+      "lat": 30.4190315,
+      "lng": -9.5879762
+    },
+    "Al-Haouz": {
+      "lat": 31.4495332,
+      "lng": -7.8273602
+    },
+    "Al-Hoceima": {
+      "lat": 35.1866869,
+      "lng": -3.9713668
+    },
+    "Aousserd": {
+      "lat": 22.5568,
+      "lng": -14.3271
+    },
+    "Azilal Province": {
+      "lat": 31.9559,
+      "lng": -6.5642
+    },
+    "Beni-Mellal": {
+      "lat": 32.3514472,
+      "lng": -6.3488373
+    },
+    "Benslimane": {
+      "lat": 33.6845318,
+      "lng": -7.1062158
+    },
+    "Berkane": {
+      "lat": 34.9401152,
+      "lng": -2.2634835
+    },
+    "Berrechid Province": {
+      "lat": 33.3791,
+      "lng": -7.5507
+    },
+    "Boujdour": {
+      "lat": 26.6195899,
+      "lng": -12.2157753
+    },
+    "Boulemane": {
+      "lat": 33.0446,
+      "lng": -3.9866
+    },
+    "Casablanca": {
+      "lat": 33.579159,
+      "lng": -7.6133615
+    },
+    "Chefchaouen Province": {
+      "lat": 35.1767,
+      "lng": -5.2619
+    },
+    "Chichaoua": {
+      "lat": 31.3878226,
+      "lng": -8.7676503
+    },
+    "Chtouka-Ait-Baha": {
+      "lat": 30.1634743,
+      "lng": -9.2617592
+    },
+    "Driouch": {
+      "lat": 34.9804,
+      "lng": -3.3811
+    },
+    "El-Jadida": {
+      "lat": 33.2173994,
+      "lng": -8.4719644
+    },
+    "Errachidia": {
+      "lat": 31.9059027,
+      "lng": -4.4700701
+    },
+    "Essaouira Province": {
+      "lat": 31.5085,
+      "lng": -9.7698
+    },
+    "Fes": {
+      "lat": 34.0367706,
+      "lng": -5.0006299
+    },
+    "Fquih Ben Salah Province": {
+      "lat": 32.5002,
+      "lng": -6.6887
+    },
+    "Guelmim": {
+      "lat": 29.0036393,
+      "lng": -10.0020235
+    },
+    "Ifrane": {
+      "lat": 33.4354,
+      "lng": -5.226
+    },
+    "Inezgane-Ait Melloul": {
+      "lat": 30.3504014,
+      "lng": -9.5257699
+    },
+    "Jerada": {
+      "lat": 34.0178,
+      "lng": -2.0306
+    },
+    "Kenitra Province": {
+      "lat": 34.2487512,
+      "lng": -6.5338855
+    },
+    "Khemisset": {
+      "lat": 33.8404004,
+      "lng": -6.1862121
+    },
+    "Khenifra": {
+      "lat": 33.0865845,
+      "lng": -5.4352584
+    },
+    "Khouribga Province": {
+      "lat": 32.8732439,
+      "lng": -6.8473692
+    },
+    "Laayoune": {
+      "lat": 27.6838,
+      "lng": -12.2001
+    },
+    "Larache": {
+      "lat": 35.085044,
+      "lng": -6.0134936
+    },
+    "M'Diq-Fnideq": {
+      "lat": 35.6869,
+      "lng": -5.3201
+    },
+    "Marrakech": {
+      "lat": 31.6300791,
+      "lng": -8.0101332
+    },
+    "Mediouna": {
+      "lat": 33.5240341,
+      "lng": -7.4968085
+    },
+    "Meknes": {
+      "lat": 33.8916913,
+      "lng": -5.5395807
+    },
+    "Midelt": {
+      "lat": 32.8151,
+      "lng": -4.9617
+    },
+    "Mohammedia": {
+      "lat": 33.6861,
+      "lng": -7.383
+    },
+    "Nador": {
+      "lat": 35.1692015,
+      "lng": -2.9290014
+    },
+    "Nouaceur": {
+      "lat": 33.4485993,
+      "lng": -7.6571601
+    },
+    "Ouarzazate Province": {
+      "lat": 31.0063874,
+      "lng": -6.9638904
+    },
+    "Oued-Ed-Dahab": {
+      "lat": 22.6558,
+      "lng": -15.6072
+    },
+    "Ouezzane Province": {
+      "lat": 34.7965,
+      "lng": -5.5791
+    },
+    "Oujda-Angad": {
+      "lat": 34.6801,
+      "lng": -1.9086
+    },
+    "Rabat": {
+      "lat": 34.0071468,
+      "lng": -6.8407112
+    },
+    "Rehamna": {
+      "lat": 32.2618695,
+      "lng": -7.9881354
+    },
+    "Safi": {
+      "lat": 32.2819778,
+      "lng": -9.0424982
+    },
+    "Sale": {
+      "lat": 34.0528183,
+      "lng": -6.7986835
+    },
+    "Sefrou": {
+      "lat": 33.8342605,
+      "lng": -4.8084941
+    },
+    "Settat Province": {
+      "lat": 33.1210656,
+      "lng": -7.5929451
+    },
+    "Sidi Slimane": {
+      "lat": 34.3098,
+      "lng": -6.3139
+    },
+    "Sidi-Kacem": {
+      "lat": 34.2207,
+      "lng": -5.7034
+    },
+    "Skhirate-Temara": {
+      "lat": 33.9202457,
+      "lng": -6.9079982
+    },
+    "Tan-Tan": {
+      "lat": 28.4412,
+      "lng": -11.1035
+    },
+    "Tanger-Assilah": {
+      "lat": 35.7719182,
+      "lng": -5.7955371
+    },
+    "Taounate Province": {
+      "lat": 34.4676084,
+      "lng": -4.7422381
+    },
+    "Taourirt": {
+      "lat": 34.4876205,
+      "lng": -2.7223291
+    },
+    "Tarfaya": {
+      "lat": 27.9385,
+      "lng": -12.9281
+    },
+    "Taroudannt": {
+      "lat": 30.4273888,
+      "lng": -8.9837347
+    },
+    "Tata": {
+      "lat": 29.7412,
+      "lng": -7.9759
+    },
+    "Taza": {
+      "lat": 34.1941254,
+      "lng": -3.9588854
+    },
+    "Tetouan": {
+      "lat": 35.6016174,
+      "lng": -5.3618129
+    },
+    "Tinghir Province": {
+      "lat": 31.3781,
+      "lng": -5.9914
+    },
+    "Tiznit Province": {
+      "lat": 29.6718226,
+      "lng": -9.7499667
     },
     "": {
       "lat": 31.791702,
@@ -9924,6 +11864,178 @@
       "lat": 35.8893874,
       "lng": -5.3213455
     },
+    "A Coruña": {
+      "lat": 43.2057448,
+      "lng": -8.4566388
+    },
+    "Albacete": {
+      "lat": 38.9426459,
+      "lng": -1.7749093
+    },
+    "Alicante": {
+      "lat": 38.3798633,
+      "lng": -0.506544
+    },
+    "Almeria": {
+      "lat": 37.0043409,
+      "lng": -2.4100967
+    },
+    "Araba / Álava": {
+      "lat": 42.870399,
+      "lng": -2.7092298
+    },
+    "Asturias": {
+      "lat": 43.431123,
+      "lng": -5.750675
+    },
+    "Avila": {
+      "lat": 40.5869217,
+      "lng": -4.770187
+    },
+    "Badajoz": {
+      "lat": 38.7472119,
+      "lng": -6.3671621
+    },
+    "Barcelona": {
+      "lat": 41.4385541,
+      "lng": 2.1424813
+    },
+    "Biscay": {
+      "lat": 43.2781227,
+      "lng": -2.8981086
+    },
+    "Burgos": {
+      "lat": 42.3483345,
+      "lng": -3.5435468
+    },
+    "Caceres": {
+      "lat": 39.7425012,
+      "lng": -6.1423644
+    },
+    "Cadiz": {
+      "lat": 36.5054183,
+      "lng": -5.9928846
+    },
+    "Castellon": {
+      "lat": 40.0215304,
+      "lng": -0.0295382
+    },
+    "Ciudad Real": {
+      "lat": 39.0018086,
+      "lng": -3.6211341
+    },
+    "Cordoba": {
+      "lat": 37.8044425,
+      "lng": -4.7332551
+    },
+    "Cuenca": {
+      "lat": 39.8320909,
+      "lng": -2.2466301
+    },
+    "Gipuzkoa": {
+      "lat": 43.2439625,
+      "lng": -2.0861897
+    },
+    "Girona": {
+      "lat": 41.977425,
+      "lng": 2.8341198
+    },
+    "Granada": {
+      "lat": 37.1396363,
+      "lng": -3.5807631
+    },
+    "Guadalajara": {
+      "lat": 40.617307,
+      "lng": -3.1140628
+    },
+    "Huelva": {
+      "lat": 37.321874,
+      "lng": -6.9090461
+    },
+    "Huesca": {
+      "lat": 42.098315,
+      "lng": -0.0688991
+    },
+    "Jaen": {
+      "lat": 37.9228856,
+      "lng": -3.5931568
+    },
+    "Las Palmas": {
+      "lat": 28.1912791,
+      "lng": -15.0545318
+    },
+    "Leon": {
+      "lat": 42.5827973,
+      "lng": -5.8528454
+    },
+    "Lleida": {
+      "lat": 41.7830417,
+      "lng": 0.8809503
+    },
+    "Lugo": {
+      "lat": 43.0011639,
+      "lng": -7.5280458
+    },
+    "Malaga": {
+      "lat": 36.6909551,
+      "lng": -4.5330884
+    },
+    "Ourense": {
+      "lat": 42.2951474,
+      "lng": -7.7891144
+    },
+    "Palencia": {
+      "lat": 42.1423947,
+      "lng": -4.5158346
+    },
+    "Pontevedra": {
+      "lat": 42.3420059,
+      "lng": -8.6671294
+    },
+    "Salamanca": {
+      "lat": 40.8992613,
+      "lng": -5.7097642
+    },
+    "Santa Cruz de Tenerife": {
+      "lat": 28.3452352,
+      "lng": -16.5579413
+    },
+    "Saragossa": {
+      "lat": 41.6426382,
+      "lng": -0.9092918
+    },
+    "Segovia": {
+      "lat": 41.0177834,
+      "lng": -4.1103375
+    },
+    "Seville": {
+      "lat": 37.3648146,
+      "lng": -5.8810524
+    },
+    "Soria": {
+      "lat": 41.6921432,
+      "lng": -2.5641122
+    },
+    "Tarragona": {
+      "lat": 41.1174624,
+      "lng": 1.1595213
+    },
+    "Teruel": {
+      "lat": 40.6442013,
+      "lng": -0.8102289
+    },
+    "Toledo": {
+      "lat": 39.9121039,
+      "lng": -4.0250003
+    },
+    "Valladolid": {
+      "lat": 41.620502,
+      "lng": -4.7377518
+    },
+    "Zamora": {
+      "lat": 41.616236,
+      "lng": -5.6963807
+    },
     "": {
       "lat": 40.463667,
       "lng": -3.74922
@@ -10009,6 +12121,434 @@
     "Aosta Valley": {
       "lat": 45.7388878,
       "lng": 7.426186599999999
+    },
+    "Ascoli Piceno": {
+      "lat": 42.9211178,
+      "lng": 13.7481632
+    },
+    "Bari": {
+      "lat": 41.0517444,
+      "lng": 16.8374534
+    },
+    "Bologna": {
+      "lat": 44.4880005,
+      "lng": 11.3820989
+    },
+    "Catania": {
+      "lat": 37.5304526,
+      "lng": 15.0417038
+    },
+    "Gorizia": {
+      "lat": 45.873541,
+      "lng": 13.5486143
+    },
+    "Milan": {
+      "lat": 45.4789393,
+      "lng": 9.1835058
+    },
+    "Monza Brianza": {
+      "lat": 45.6158321,
+      "lng": 9.2494466
+    },
+    "Naples": {
+      "lat": 40.8555388,
+      "lng": 14.2880687
+    },
+    "Padua": {
+      "lat": 45.4071742,
+      "lng": 11.8583563
+    },
+    "Pesaro and Urbino": {
+      "lat": 43.8254607,
+      "lng": 12.8603449
+    },
+    "Province of Agrigento": {
+      "lat": 37.3671737,
+      "lng": 13.5536149
+    },
+    "Province of Alessandria": {
+      "lat": 44.8737207,
+      "lng": 8.6854559
+    },
+    "Province of Ancona": {
+      "lat": 43.5438995,
+      "lng": 13.3338023
+    },
+    "Province of Arezzo": {
+      "lat": 43.4830435,
+      "lng": 11.7999845
+    },
+    "Province of Asti": {
+      "lat": 44.8575488,
+      "lng": 8.2183439
+    },
+    "Province of Avellino": {
+      "lat": 40.9447578,
+      "lng": 14.9331085
+    },
+    "Province of Barletta-Andria-Trani": {
+      "lat": 41.2633438,
+      "lng": 16.2826905
+    },
+    "Province of Belluno": {
+      "lat": 46.2019997,
+      "lng": 12.1418403
+    },
+    "Province of Benevento": {
+      "lat": 41.1630619,
+      "lng": 14.6943415
+    },
+    "Province of Bergamo": {
+      "lat": 45.6776404,
+      "lng": 9.6958837
+    },
+    "Province of Biella": {
+      "lat": 45.5702377,
+      "lng": 8.1042212
+    },
+    "Province of Brescia": {
+      "lat": 45.5510968,
+      "lng": 10.2340727
+    },
+    "Province of Brindisi": {
+      "lat": 40.6194542,
+      "lng": 17.7197294
+    },
+    "Province of Cagliari": {
+      "lat": 39.2336813,
+      "lng": 9.1244697
+    },
+    "Province of Caltanissetta": {
+      "lat": 37.3404818,
+      "lng": 14.0765167
+    },
+    "Province of Campobasso": {
+      "lat": 41.6801249,
+      "lng": 14.78646
+    },
+    "Province of Caserta": {
+      "lat": 41.0818948,
+      "lng": 14.2376005
+    },
+    "Province of Catanzaro": {
+      "lat": 38.8888061,
+      "lng": 16.4753096
+    },
+    "Province of Chieti": {
+      "lat": 42.2429942,
+      "lng": 14.3549822
+    },
+    "Province of Como": {
+      "lat": 45.7764231,
+      "lng": 9.1008604
+    },
+    "Province of Cosenza": {
+      "lat": 39.4352804,
+      "lng": 16.2693591
+    },
+    "Province of Cremona": {
+      "lat": 45.2607917,
+      "lng": 9.8608153
+    },
+    "Province of Crotone": {
+      "lat": 39.0890088,
+      "lng": 17.0719634
+    },
+    "Province of Cuneo": {
+      "lat": 44.5581976,
+      "lng": 7.7158373
+    },
+    "Province of Enna": {
+      "lat": 37.590607,
+      "lng": 14.4053127
+    },
+    "Province of Fermo": {
+      "lat": 43.0870151,
+      "lng": 13.6619042
+    },
+    "Province of Ferrara": {
+      "lat": 44.795012,
+      "lng": 11.6816068
+    },
+    "Province of Florence": {
+      "lat": 43.7849081,
+      "lng": 11.2160428
+    },
+    "Province of Forlì-Cesena": {
+      "lat": 44.158142,
+      "lng": 12.1787165
+    },
+    "Province of Frosinone": {
+      "lat": 41.6346479,
+      "lng": 13.4413408
+    },
+    "Province of Genoa": {
+      "lat": 44.4026798,
+      "lng": 8.9998117
+    },
+    "Province of Imperia": {
+      "lat": 43.8521212,
+      "lng": 7.8825105
+    },
+    "Province of Isernia": {
+      "lat": 41.5462214,
+      "lng": 14.139668
+    },
+    "Province of L'Aquila": {
+      "lat": 42.1767854,
+      "lng": 13.5058903
+    },
+    "Province of La Spezia": {
+      "lat": 44.1197737,
+      "lng": 9.8554581
+    },
+    "Province of Lecco": {
+      "lat": 45.8150016,
+      "lng": 9.3666495
+    },
+    "Province of Livorno": {
+      "lat": 43.3569558,
+      "lng": 10.410515
+    },
+    "Province of Lodi": {
+      "lat": 45.252966,
+      "lng": 9.5443979
+    },
+    "Province of Lucca": {
+      "lat": 43.8912918,
+      "lng": 10.4190533
+    },
+    "Province of Macerata": {
+      "lat": 43.2946786,
+      "lng": 13.4156438
+    },
+    "Province of Mantua": {
+      "lat": 45.1725155,
+      "lng": 10.7012826
+    },
+    "Province of Massa-Carrara": {
+      "lat": 44.1170903,
+      "lng": 10.0716031
+    },
+    "Province of Matera": {
+      "lat": 40.4970698,
+      "lng": 16.5682874
+    },
+    "Province of Messina": {
+      "lat": 38.1428415,
+      "lng": 15.3036906
+    },
+    "Province of Modena": {
+      "lat": 44.6439119,
+      "lng": 10.9313846
+    },
+    "Province of Novara": {
+      "lat": 45.5529659,
+      "lng": 8.5929253
+    },
+    "Province of Nuoro": {
+      "lat": 40.2038683,
+      "lng": 9.3581584
+    },
+    "Province of Oristano": {
+      "lat": 39.9193863,
+      "lng": 8.6723967
+    },
+    "Province of Palermo": {
+      "lat": 38.0992936,
+      "lng": 13.3734129
+    },
+    "Province of Parma": {
+      "lat": 44.7915423,
+      "lng": 10.2673426
+    },
+    "Province of Pavia": {
+      "lat": 45.1895747,
+      "lng": 9.0555374
+    },
+    "Province of Perugia": {
+      "lat": 43.0961471,
+      "lng": 12.4379215
+    },
+    "Province of Pescara": {
+      "lat": 42.4502503,
+      "lng": 14.1477548
+    },
+    "Province of Piacenza": {
+      "lat": 45.0067396,
+      "lng": 9.679002
+    },
+    "Province of Pisa": {
+      "lat": 43.6791731,
+      "lng": 10.5427351
+    },
+    "Province of Pistoia": {
+      "lat": 43.9032435,
+      "lng": 10.8691796
+    },
+    "Province of Pordenone": {
+      "lat": 45.9720784,
+      "lng": 12.6859555
+    },
+    "Province of Potenza": {
+      "lat": 40.5739177,
+      "lng": 15.8084033
+    },
+    "Province of Ragusa": {
+      "lat": 36.8814429,
+      "lng": 14.7083484
+    },
+    "Province of Ravenna": {
+      "lat": 44.3856682,
+      "lng": 12.0920953
+    },
+    "Province of Reggio Calabria": {
+      "lat": 38.182921,
+      "lng": 15.8188968
+    },
+    "Province of Reggio Emilia": {
+      "lat": 44.7178889,
+      "lng": 10.6314
+    },
+    "Province of Rieti": {
+      "lat": 42.3491047,
+      "lng": 12.8185898
+    },
+    "Province of Rimini": {
+      "lat": 44.0257691,
+      "lng": 12.5676825
+    },
+    "Province of Rovigo": {
+      "lat": 45.0370926,
+      "lng": 11.829422
+    },
+    "Province of Salerno": {
+      "lat": 40.6033863,
+      "lng": 14.8988211
+    },
+    "Province of Sassari": {
+      "lat": 40.765827,
+      "lng": 8.8032365
+    },
+    "Province of Savona": {
+      "lat": 44.2367822,
+      "lng": 8.36831
+    },
+    "Province of Siena": {
+      "lat": 43.2731988,
+      "lng": 11.3997969
+    },
+    "Province of Sondrio": {
+      "lat": 46.2237417,
+      "lng": 9.8104734
+    },
+    "Province of Taranto": {
+      "lat": 40.5018208,
+      "lng": 17.2336025
+    },
+    "Province of Teramo": {
+      "lat": 42.7188563,
+      "lng": 13.8496802
+    },
+    "Province of Terni": {
+      "lat": 42.6506887,
+      "lng": 12.4886218
+    },
+    "Province of Trapani": {
+      "lat": 37.8817104,
+      "lng": 12.6455853
+    },
+    "Province of Trente": {
+      "lat": 46.060142,
+      "lng": 11.090141
+    },
+    "Province of Treviso": {
+      "lat": 45.7401073,
+      "lng": 12.193347
+    },
+    "Province of Varese": {
+      "lat": 45.7222047,
+      "lng": 8.8302999
+    },
+    "Province of Vercelli": {
+      "lat": 45.4305017,
+      "lng": 8.3009651
+    },
+    "Province of Verona": {
+      "lat": 45.4333518,
+      "lng": 10.9954821
+    },
+    "Province of Vibo Valentia": {
+      "lat": 38.6556408,
+      "lng": 16.0853479
+    },
+    "Province of Vicenza": {
+      "lat": 45.6062156,
+      "lng": 11.5256402
+    },
+    "Province of Viterbo": {
+      "lat": 42.3861602,
+      "lng": 12.1090206
+    },
+    "Provincia di Foggia": {
+      "lat": 41.5489303,
+      "lng": 15.6146317
+    },
+    "Provincia di Grosseto": {
+      "lat": 42.742302,
+      "lng": 11.1010905
+    },
+    "Provincia di Latina": {
+      "lat": 41.4195201,
+      "lng": 13.1427022
+    },
+    "Provincia di Lecce": {
+      "lat": 40.2120429,
+      "lng": 18.1605891
+    },
+    "Provincia di Prato": {
+      "lat": 43.883439,
+      "lng": 11.0823834
+    },
+    "Rome": {
+      "lat": 41.8852454,
+      "lng": 12.521392
+    },
+    "South Sardinia": {
+      "lat": 39.3637626,
+      "lng": 8.7597621
+    },
+    "South Tyrol": {
+      "lat": 46.5859728,
+      "lng": 11.373529
+    },
+    "Syracuse": {
+      "lat": 37.0829743,
+      "lng": 15.1417448
+    },
+    "Trieste": {
+      "lat": 45.6485053,
+      "lng": 13.774367
+    },
+    "Turin": {
+      "lat": 45.0970412,
+      "lng": 7.6443361
+    },
+    "Udine": {
+      "lat": 46.0539369,
+      "lng": 13.193886
+    },
+    "Valle d'Aosta": {
+      "lat": 45.7328533,
+      "lng": 7.4083488
+    },
+    "Venice": {
+      "lat": 45.4605694,
+      "lng": 12.3454455
+    },
+    "Verbania": {
+      "lat": 45.9709902,
+      "lng": 8.4420724
     },
     "": {
       "lat": 41.87194,
@@ -10272,6 +12812,14 @@
       "lat": 35.9261416,
       "lng": 14.4803358
     },
+    "Kirkop": {
+      "lat": 35.8463,
+      "lng": 14.4842
+    },
+    "Mtarfa": {
+      "lat": 35.8894,
+      "lng": 14.4001
+    },
     "": {
       "lat": 35.937496,
       "lng": 14.375416
@@ -10378,6 +12926,146 @@
       "lat": 64.1846369,
       "lng": -21.6131424
     },
+    "Akraneskaupstadur": {
+      "lat": 64.3219,
+      "lng": -22.0844
+    },
+    "Akureyrarkaupstadur": {
+      "lat": 65.6851378,
+      "lng": -18.0838254
+    },
+    "Blaskogabyggd": {
+      "lat": 64.1971191,
+      "lng": -20.5836038
+    },
+    "Borgarbyggd": {
+      "lat": 64.5540579,
+      "lng": -21.82754
+    },
+    "Dalvikurbyggd": {
+      "lat": 65.9702,
+      "lng": -18.5205
+    },
+    "Fjallabyggd": {
+      "lat": 66.1552,
+      "lng": -18.9025
+    },
+    "Fjardabyggd": {
+      "lat": 65.0459725,
+      "lng": -14.0838926
+    },
+    "Gardabaer": {
+      "lat": 64.0877696,
+      "lng": -21.9311533
+    },
+    "Grindavikurbaer": {
+      "lat": 63.8362,
+      "lng": -22.4326
+    },
+    "Grundarfjardarbaer": {
+      "lat": 64.9272,
+      "lng": -23.2681
+    },
+    "Grytubakkahreppur": {
+      "lat": 65.9511,
+      "lng": -18.1849
+    },
+    "Hafnarfjardarkaupstadur": {
+      "lat": 64.0660202,
+      "lng": -21.9452527
+    },
+    "Hunabyggd": {
+      "lat": 65.6575,
+      "lng": -20.2793
+    },
+    "Hunathing Vestra": {
+      "lat": 65.3968,
+      "lng": -20.9532
+    },
+    "Hveragerdisbaer": {
+      "lat": 64.0026,
+      "lng": -21.1827
+    },
+    "Isafjardarbaer": {
+      "lat": 66.0237013,
+      "lng": -23.219023
+    },
+    "Kopavogsbaer": {
+      "lat": 64.1133092,
+      "lng": -21.9038223
+    },
+    "Mosfellsbaer": {
+      "lat": 64.168665,
+      "lng": -21.6894476
+    },
+    "Mulathing": {
+      "lat": 65.169321,
+      "lng": -14.3602338
+    },
+    "Myrdalshreppur": {
+      "lat": 63.4137,
+      "lng": -19.0085
+    },
+    "Nordurthing": {
+      "lat": 66.1069485,
+      "lng": -17.1212971
+    },
+    "Rangarthing Eystra": {
+      "lat": 63.7488,
+      "lng": -20.2164
+    },
+    "Rangarthing Ytra": {
+      "lat": 63.8335,
+      "lng": -20.4088
+    },
+    "Reykjanesbaer": {
+      "lat": 63.991898,
+      "lng": -22.5457279
+    },
+    "Reykjavikurborg": {
+      "lat": 64.1352169,
+      "lng": -21.8883508
+    },
+    "Seltjarnarneskaupstadur": {
+      "lat": 64.1498,
+      "lng": -22.0004
+    },
+    "Snaefellsbaer": {
+      "lat": 64.9010733,
+      "lng": -23.7479158
+    },
+    "Stykkisholmur-Helgafellssveit": {
+      "lat": 65.0791,
+      "lng": -22.7321
+    },
+    "Sveitarfelagid Arborg": {
+      "lat": 63.9301957,
+      "lng": -20.9931783
+    },
+    "Sveitarfelagid Hornafjoerdur": {
+      "lat": 64.2535,
+      "lng": -15.2205
+    },
+    "Sveitarfelagid OElfus": {
+      "lat": 63.8582,
+      "lng": -21.3693
+    },
+    "Sveitarfelagid Skagafjoerdur": {
+      "lat": 65.722018,
+      "lng": -19.5897905
+    },
+    "Sveitarfelagid Vogar": {
+      "lat": 63.98,
+      "lng": -22.3927
+    },
+    "Vestmannaeyjar": {
+      "lat": 63.4452,
+      "lng": -20.2741
+    },
+    "Vopnafjardarhreppur": {
+      "lat": 65.7552,
+      "lng": -14.8201
+    },
     "": {
       "lat": 64.963051,
       "lng": -19.020835
@@ -10400,6 +13088,870 @@
       "lat": 54.7877149,
       "lng": -6.4923145
     },
+    "Aberdeen City": {
+      "lat": 57.1470048,
+      "lng": -2.10208
+    },
+    "Aberdeenshire": {
+      "lat": 57.3035436,
+      "lng": -2.3631182
+    },
+    "Anglesey": {
+      "lat": 53.2782303,
+      "lng": -4.3452853
+    },
+    "Angus": {
+      "lat": 56.6611479,
+      "lng": -2.6590798
+    },
+    "Antrim and Newtownabbey": {
+      "lat": 54.6890457,
+      "lng": -6.0321
+    },
+    "Ards and North Down": {
+      "lat": 54.5837856,
+      "lng": -5.6660604
+    },
+    "Argyll and Bute": {
+      "lat": 56.1234836,
+      "lng": -5.1910435
+    },
+    "Armagh City Banbridge and Craigavon": {
+      "lat": 54.414826,
+      "lng": -6.3743338
+    },
+    "Barking and Dagenham": {
+      "lat": 51.5436942,
+      "lng": 0.1340372
+    },
+    "Barnet": {
+      "lat": 51.6082331,
+      "lng": -0.215671
+    },
+    "Barnsley": {
+      "lat": 53.5545783,
+      "lng": -1.5125671
+    },
+    "Bath and North East Somerset": {
+      "lat": 51.3578178,
+      "lng": -2.3738862
+    },
+    "Bedford": {
+      "lat": 52.1222782,
+      "lng": -0.4727519
+    },
+    "Belfast": {
+      "lat": 54.5400434,
+      "lng": -5.9745368
+    },
+    "Bexley": {
+      "lat": 51.4621763,
+      "lng": 0.1407673
+    },
+    "Birmingham": {
+      "lat": 52.4904498,
+      "lng": -1.8934597
+    },
+    "Blackburn with Darwen": {
+      "lat": 53.7685486,
+      "lng": -2.4980909
+    },
+    "Blackpool": {
+      "lat": 53.8155834,
+      "lng": -3.0572724
+    },
+    "Blaenau Gwent": {
+      "lat": 51.7640921,
+      "lng": -3.2001762
+    },
+    "Bolton": {
+      "lat": 53.5849108,
+      "lng": -2.4364362
+    },
+    "Borough of Bury": {
+      "lat": 53.610756,
+      "lng": -2.3151315
+    },
+    "Bournemouth, Christchurch and Poole Council": {
+      "lat": 50.7220141,
+      "lng": -1.9054295
+    },
+    "Bracknell Forest": {
+      "lat": 51.3938214,
+      "lng": -0.7721809
+    },
+    "Bradford": {
+      "lat": 53.8144375,
+      "lng": -1.7935555
+    },
+    "Brent": {
+      "lat": 51.5535333,
+      "lng": -0.2786731
+    },
+    "Brighton and Hove": {
+      "lat": 50.8477545,
+      "lng": -0.1346202
+    },
+    "Bristol": {
+      "lat": 51.4556154,
+      "lng": -2.5886773
+    },
+    "Bromley": {
+      "lat": 51.3857972,
+      "lng": 0.0283658
+    },
+    "Buckinghamshire": {
+      "lat": 51.7084248,
+      "lng": -0.7502787
+    },
+    "Caerphilly County Borough": {
+      "lat": 51.6338727,
+      "lng": -3.2219705
+    },
+    "Calderdale": {
+      "lat": 53.7152132,
+      "lng": -1.9023347
+    },
+    "Cambridgeshire": {
+      "lat": 52.2917876,
+      "lng": 0.0589804
+    },
+    "Camden": {
+      "lat": 51.5365116,
+      "lng": -0.1771925
+    },
+    "Cardiff": {
+      "lat": 51.490714,
+      "lng": -3.155901
+    },
+    "Carmarthenshire": {
+      "lat": 51.8169006,
+      "lng": -4.1824845
+    },
+    "Causeway Coast and Glens": {
+      "lat": 55.1102019,
+      "lng": -6.606951
+    },
+    "Central Bedfordshire": {
+      "lat": 51.9675481,
+      "lng": -0.4702247
+    },
+    "Ceredigion": {
+      "lat": 52.2372684,
+      "lng": -4.1706332
+    },
+    "Cheshire": {
+      "lat": 53.234192,
+      "lng": -2.8060013
+    },
+    "Cheshire East": {
+      "lat": 53.1825319,
+      "lng": -2.2899554
+    },
+    "City and County of Swansea": {
+      "lat": 51.6509412,
+      "lng": -3.9350636
+    },
+    "City of London": {
+      "lat": 51.5092001,
+      "lng": -0.0941064
+    },
+    "City of Westminster": {
+      "lat": 51.5077005,
+      "lng": -0.1560381
+    },
+    "Clackmannanshire": {
+      "lat": 56.1253729,
+      "lng": -3.7891463
+    },
+    "Conwy": {
+      "lat": 53.2796579,
+      "lng": -3.7712743
+    },
+    "Cornwall": {
+      "lat": 50.3246689,
+      "lng": -4.9634483
+    },
+    "County Borough of Bridgend": {
+      "lat": 51.517277,
+      "lng": -3.5936008
+    },
+    "Coventry": {
+      "lat": 52.4071419,
+      "lng": -1.5075411
+    },
+    "Croydon": {
+      "lat": 51.3586979,
+      "lng": -0.059855
+    },
+    "Cumbria": {
+      "lat": 54.5907015,
+      "lng": -3.0988007
+    },
+    "Darlington": {
+      "lat": 54.540748,
+      "lng": -1.5350178
+    },
+    "Denbighshire": {
+      "lat": 53.2228793,
+      "lng": -3.4191744
+    },
+    "Derby": {
+      "lat": 52.9216181,
+      "lng": -1.4709904
+    },
+    "Derbyshire": {
+      "lat": 53.1459013,
+      "lng": -1.5629921
+    },
+    "Derry City and Strabane": {
+      "lat": 54.9710437,
+      "lng": -7.3029763
+    },
+    "Devon": {
+      "lat": 50.740804,
+      "lng": -3.6662603
+    },
+    "Doncaster": {
+      "lat": 53.5213932,
+      "lng": -1.1322624
+    },
+    "Dorset": {
+      "lat": 50.7678784,
+      "lng": -2.3182822
+    },
+    "Dudley": {
+      "lat": 52.4772186,
+      "lng": -2.1134305
+    },
+    "Dumfries and Galloway": {
+      "lat": 55.0338759,
+      "lng": -3.7941007
+    },
+    "Dundee City": {
+      "lat": 56.5230959,
+      "lng": -3.061903
+    },
+    "Durham": {
+      "lat": 54.74908,
+      "lng": -1.6099901
+    },
+    "Ealing": {
+      "lat": 51.5166117,
+      "lng": -0.307324
+    },
+    "East Ayrshire": {
+      "lat": 55.5780749,
+      "lng": -4.445005
+    },
+    "East Dunbartonshire": {
+      "lat": 55.933107,
+      "lng": -4.2150663
+    },
+    "East Lothian": {
+      "lat": 55.9696105,
+      "lng": -2.8256345
+    },
+    "East Renfrewshire": {
+      "lat": 55.8011531,
+      "lng": -4.3966485
+    },
+    "East Riding of Yorkshire": {
+      "lat": 53.8630264,
+      "lng": -0.4289331
+    },
+    "East Sussex": {
+      "lat": 50.8708963,
+      "lng": 0.29696
+    },
+    "Edinburgh": {
+      "lat": 55.9536004,
+      "lng": -3.2049692
+    },
+    "Enfield": {
+      "lat": 51.6419454,
+      "lng": -0.101412
+    },
+    "Essex": {
+      "lat": 51.7622518,
+      "lng": 0.5542951
+    },
+    "Falkirk": {
+      "lat": 55.9929133,
+      "lng": -3.7667594
+    },
+    "Fermanagh and Omagh": {
+      "lat": 54.4687811,
+      "lng": -7.4886466
+    },
+    "Fife": {
+      "lat": 56.1809025,
+      "lng": -3.2563733
+    },
+    "Flintshire": {
+      "lat": 53.2122961,
+      "lng": -3.1320845
+    },
+    "Gateshead": {
+      "lat": 54.9602212,
+      "lng": -1.638036
+    },
+    "Glasgow City": {
+      "lat": 55.8651623,
+      "lng": -4.2587216
+    },
+    "Gloucestershire": {
+      "lat": 51.8364409,
+      "lng": -2.1916497
+    },
+    "Greenwich": {
+      "lat": 51.4786246,
+      "lng": 0.0566883
+    },
+    "Gwynedd": {
+      "lat": 53.0357682,
+      "lng": -4.1064341
+    },
+    "Hackney": {
+      "lat": 51.5503854,
+      "lng": -0.0563484
+    },
+    "Halton": {
+      "lat": 53.3463929,
+      "lng": -2.6802019
+    },
+    "Hammersmith and Fulham": {
+      "lat": 51.481187,
+      "lng": -0.2016444
+    },
+    "Hampshire": {
+      "lat": 51.0747559,
+      "lng": -1.1385663
+    },
+    "Haringey": {
+      "lat": 51.594432,
+      "lng": -0.0925185
+    },
+    "Harrow": {
+      "lat": 51.5862207,
+      "lng": -0.3429929
+    },
+    "Hartlepool": {
+      "lat": 54.6963489,
+      "lng": -1.2218255
+    },
+    "Havering": {
+      "lat": 51.5673212,
+      "lng": 0.1984024
+    },
+    "Herefordshire": {
+      "lat": 52.0988201,
+      "lng": -2.6954501
+    },
+    "Hertfordshire": {
+      "lat": 51.7891804,
+      "lng": -0.2651452
+    },
+    "Highland": {
+      "lat": 57.5793968,
+      "lng": -4.3055286
+    },
+    "Hillingdon": {
+      "lat": 51.5460733,
+      "lng": -0.447144
+    },
+    "Hounslow": {
+      "lat": 51.4708674,
+      "lng": -0.3441622
+    },
+    "Inverclyde": {
+      "lat": 55.9398114,
+      "lng": -4.7631714
+    },
+    "Isle of Wight": {
+      "lat": 50.6869665,
+      "lng": -1.2377355
+    },
+    "Isles of Scilly": {
+      "lat": 49.9112153,
+      "lng": -6.3322001
+    },
+    "Islington": {
+      "lat": 51.5408899,
+      "lng": -0.1055461
+    },
+    "Kent": {
+      "lat": 51.275202,
+      "lng": 0.7093515
+    },
+    "Kingston upon Hull": {
+      "lat": 53.7439482,
+      "lng": -0.3105366
+    },
+    "Kingston upon Thames": {
+      "lat": 51.3955394,
+      "lng": -0.2858655
+    },
+    "Kirklees": {
+      "lat": 53.6589407,
+      "lng": -1.7309046
+    },
+    "Knowsley": {
+      "lat": 53.4215781,
+      "lng": -2.7917022
+    },
+    "Lambeth": {
+      "lat": 51.445008,
+      "lng": -0.122642
+    },
+    "Lancashire": {
+      "lat": 53.8033319,
+      "lng": -2.6652287
+    },
+    "Leeds": {
+      "lat": 53.8008282,
+      "lng": -1.5541328
+    },
+    "Leicester": {
+      "lat": 52.6381158,
+      "lng": -1.1394065
+    },
+    "Leicestershire": {
+      "lat": 52.6588138,
+      "lng": -1.1861775
+    },
+    "Lewisham": {
+      "lat": 51.4769293,
+      "lng": -0.0272976
+    },
+    "Lincolnshire": {
+      "lat": 53.0771273,
+      "lng": -0.3206763
+    },
+    "Lisburn and Castlereagh": {
+      "lat": 54.5346063,
+      "lng": -6.1842068
+    },
+    "Liverpool": {
+      "lat": 53.4118054,
+      "lng": -2.9700281
+    },
+    "Luton": {
+      "lat": 51.8651174,
+      "lng": -0.4644984
+    },
+    "Manchester": {
+      "lat": 53.479973,
+      "lng": -2.2458125
+    },
+    "Medway": {
+      "lat": 51.3961281,
+      "lng": 0.5166948
+    },
+    "Merthyr Tydfil": {
+      "lat": 51.7313119,
+      "lng": -3.3603404
+    },
+    "Merton": {
+      "lat": 51.4101347,
+      "lng": -0.1798105
+    },
+    "Mid Ulster": {
+      "lat": 54.6430565,
+      "lng": -6.6362389
+    },
+    "Mid and East Antrim": {
+      "lat": 54.8524139,
+      "lng": -6.1690725
+    },
+    "Middlesbrough": {
+      "lat": 54.5722462,
+      "lng": -1.2278042
+    },
+    "Midlothian": {
+      "lat": 55.8632668,
+      "lng": -3.0982706
+    },
+    "Milton Keynes": {
+      "lat": 52.0394031,
+      "lng": -0.7365078
+    },
+    "Monmouthshire": {
+      "lat": 51.7189914,
+      "lng": -2.816603
+    },
+    "Moray": {
+      "lat": 57.6328874,
+      "lng": -3.2824045
+    },
+    "Neath Port Talbot": {
+      "lat": 51.66874,
+      "lng": -3.7188483
+    },
+    "Newcastle upon Tyne": {
+      "lat": 54.9759769,
+      "lng": -1.6176338
+    },
+    "Newham": {
+      "lat": 51.5282612,
+      "lng": 0.0376524
+    },
+    "Newport": {
+      "lat": 51.589748,
+      "lng": -2.9936882
+    },
+    "Newry Mourne and Down": {
+      "lat": 54.2241403,
+      "lng": -6.0186772
+    },
+    "Norfolk": {
+      "lat": 52.6402154,
+      "lng": 1.132765
+    },
+    "North Ayrshire": {
+      "lat": 55.6516294,
+      "lng": -4.7231736
+    },
+    "North East Lincolnshire": {
+      "lat": 53.5680388,
+      "lng": -0.0958288
+    },
+    "North Lanarkshire": {
+      "lat": 55.8383265,
+      "lng": -3.952167
+    },
+    "North Lincolnshire": {
+      "lat": 53.6178388,
+      "lng": -0.6276615
+    },
+    "North Somerset": {
+      "lat": 51.3544695,
+      "lng": -2.9234907
+    },
+    "North Tyneside": {
+      "lat": 55.0278425,
+      "lng": -1.4867387
+    },
+    "North Yorkshire": {
+      "lat": 54.1559724,
+      "lng": -1.2325179
+    },
+    "Northamptonshire": {
+      "lat": 52.2999315,
+      "lng": -0.8175942
+    },
+    "Northumberland": {
+      "lat": 55.1758296,
+      "lng": -1.7511201
+    },
+    "Nottingham": {
+      "lat": 52.9570457,
+      "lng": -1.1623194
+    },
+    "Nottinghamshire": {
+      "lat": 53.1483028,
+      "lng": -1.0803498
+    },
+    "Oldham": {
+      "lat": 53.5443873,
+      "lng": -2.1176225
+    },
+    "Orkney Islands": {
+      "lat": 59.0104207,
+      "lng": -2.9510501
+    },
+    "Oxfordshire": {
+      "lat": 51.77026,
+      "lng": -1.2817147
+    },
+    "Pembrokeshire": {
+      "lat": 51.775162,
+      "lng": -4.9181185
+    },
+    "Perth and Kinross": {
+      "lat": 56.4137032,
+      "lng": -3.516352
+    },
+    "Peterborough": {
+      "lat": 52.5791361,
+      "lng": -0.2541643
+    },
+    "Plymouth": {
+      "lat": 50.3711238,
+      "lng": -4.1390191
+    },
+    "Portsmouth": {
+      "lat": 50.802466,
+      "lng": -1.0878312
+    },
+    "Powys": {
+      "lat": 52.3844277,
+      "lng": -3.3400848
+    },
+    "Reading": {
+      "lat": 51.4543007,
+      "lng": -0.9678607
+    },
+    "Redbridge": {
+      "lat": 51.5712908,
+      "lng": 0.0673852
+    },
+    "Redcar and Cleveland": {
+      "lat": 54.577368,
+      "lng": -1.0302377
+    },
+    "Renfrewshire": {
+      "lat": 55.8481737,
+      "lng": -4.4532599
+    },
+    "Rhondda Cynon Taf": {
+      "lat": 51.6387217,
+      "lng": -3.4241321
+    },
+    "Richmond upon Thames": {
+      "lat": 51.443959,
+      "lng": -0.317122
+    },
+    "Rochdale": {
+      "lat": 53.6108787,
+      "lng": -2.135153
+    },
+    "Rotherham": {
+      "lat": 53.435304,
+      "lng": -1.3255316
+    },
+    "Royal Kensington and Chelsea": {
+      "lat": 51.4930366,
+      "lng": -0.1702677
+    },
+    "Rutland": {
+      "lat": 52.6693531,
+      "lng": -0.8176305
+    },
+    "Salford": {
+      "lat": 53.4910289,
+      "lng": -2.3017426
+    },
+    "Sandwell": {
+      "lat": 52.5170595,
+      "lng": -2.0229013
+    },
+    "Sefton": {
+      "lat": 53.5891396,
+      "lng": -3.0226807
+    },
+    "Sheffield": {
+      "lat": 53.3795086,
+      "lng": -1.4570421
+    },
+    "Shetland Islands": {
+      "lat": 60.256447,
+      "lng": -1.2439389
+    },
+    "Shropshire": {
+      "lat": 52.7079416,
+      "lng": -2.7331692
+    },
+    "Slough": {
+      "lat": 51.5356414,
+      "lng": -0.6667681
+    },
+    "Solihull": {
+      "lat": 52.4152583,
+      "lng": -1.7766271
+    },
+    "Somerset": {
+      "lat": 51.0696363,
+      "lng": -2.8736271
+    },
+    "South Ayrshire": {
+      "lat": 55.4438831,
+      "lng": -4.638641
+    },
+    "South Gloucestershire": {
+      "lat": 51.5275826,
+      "lng": -2.415596
+    },
+    "South Lanarkshire": {
+      "lat": 55.7287829,
+      "lng": -3.9529188
+    },
+    "South Tyneside": {
+      "lat": 54.9753336,
+      "lng": -1.4409519
+    },
+    "Southampton": {
+      "lat": 50.9148493,
+      "lng": -1.4056437
+    },
+    "Southend-on-Sea": {
+      "lat": 51.543113,
+      "lng": 0.7000745
+    },
+    "Southwark": {
+      "lat": 51.4825031,
+      "lng": -0.0764586
+    },
+    "St. Helens": {
+      "lat": 53.4382669,
+      "lng": -2.7043878
+    },
+    "Staffordshire": {
+      "lat": 52.7830315,
+      "lng": -1.9120153
+    },
+    "Stirling": {
+      "lat": 56.133791,
+      "lng": -4.1933663
+    },
+    "Stockport": {
+      "lat": 53.4083659,
+      "lng": -2.1649817
+    },
+    "Stockton-on-Tees": {
+      "lat": 54.5649166,
+      "lng": -1.3178161
+    },
+    "Stoke-on-Trent": {
+      "lat": 53.0012607,
+      "lng": -2.1741693
+    },
+    "Suffolk": {
+      "lat": 52.1930783,
+      "lng": 1.042848
+    },
+    "Sunderland": {
+      "lat": 54.8935061,
+      "lng": -1.4215834
+    },
+    "Surrey": {
+      "lat": 51.2959541,
+      "lng": -0.4445131
+    },
+    "Sutton": {
+      "lat": 51.3638912,
+      "lng": -0.1989989
+    },
+    "Swindon": {
+      "lat": 51.5572128,
+      "lng": -1.7745049
+    },
+    "Tameside": {
+      "lat": 53.4880085,
+      "lng": -2.0808352
+    },
+    "Telford and Wrekin": {
+      "lat": 52.6874833,
+      "lng": -2.4494186
+    },
+    "The Scottish Borders": {
+      "lat": 55.6253634,
+      "lng": -2.6961781
+    },
+    "Thurrock": {
+      "lat": 51.4892792,
+      "lng": 0.3321734
+    },
+    "Torbay": {
+      "lat": 50.4559566,
+      "lng": -3.5464795
+    },
+    "Torfaen County Borough": {
+      "lat": 51.6765699,
+      "lng": -3.0243084
+    },
+    "Tower Hamlets": {
+      "lat": 51.5112423,
+      "lng": -0.0341472
+    },
+    "Trafford": {
+      "lat": 53.3965941,
+      "lng": -2.3280359
+    },
+    "Vale of Glamorgan": {
+      "lat": 51.4178965,
+      "lng": -3.2722797
+    },
+    "Wakefield": {
+      "lat": 53.6973918,
+      "lng": -1.4147046
+    },
+    "Walsall": {
+      "lat": 52.5964736,
+      "lng": -1.9960415
+    },
+    "Waltham Forest": {
+      "lat": 51.5850324,
+      "lng": -0.0109023
+    },
+    "Wandsworth": {
+      "lat": 51.4438785,
+      "lng": -0.1901268
+    },
+    "Warrington": {
+      "lat": 53.4046502,
+      "lng": -2.5986398
+    },
+    "Warwickshire": {
+      "lat": 52.3312831,
+      "lng": -1.5115979
+    },
+    "West Berkshire": {
+      "lat": 51.4110726,
+      "lng": -1.3286946
+    },
+    "West Dunbartonshire": {
+      "lat": 55.9528122,
+      "lng": -4.4869189
+    },
+    "West Lothian": {
+      "lat": 55.8950042,
+      "lng": -3.5864663
+    },
+    "West Sussex": {
+      "lat": 50.9446356,
+      "lng": -0.3735677
+    },
+    "Western Isles": {
+      "lat": 58.0174132,
+      "lng": -6.6315855
+    },
+    "Wigan": {
+      "lat": 53.524878,
+      "lng": -2.596008
+    },
+    "Wiltshire": {
+      "lat": 51.2927446,
+      "lng": -1.9872573
+    },
+    "Windsor and Maidenhead": {
+      "lat": 51.4842765,
+      "lng": -0.6786525
+    },
+    "Wirral": {
+      "lat": 53.3948542,
+      "lng": -3.0745225
+    },
+    "Wokingham": {
+      "lat": 51.3808838,
+      "lng": -0.8641347
+    },
+    "Wolverhampton": {
+      "lat": 52.5800321,
+      "lng": -2.1051702
+    },
+    "Worcestershire": {
+      "lat": 52.2458618,
+      "lng": -2.1204287
+    },
+    "Wrexham": {
+      "lat": 53.042898,
+      "lng": -3.048137
+    },
+    "York": {
+      "lat": 53.9619497,
+      "lng": -1.0820587
+    },
     "": {
       "lat": 55.378051,
       "lng": -3.435973
@@ -10421,6 +13973,106 @@
     "Leinster": {
       "lat": 53.3271538,
       "lng": -7.514084100000001
+    },
+    "Cavan": {
+      "lat": 53.9654064,
+      "lng": -7.2456304
+    },
+    "Clare": {
+      "lat": 52.8688688,
+      "lng": -9.0284102
+    },
+    "Co Kerry": {
+      "lat": 52.1897889,
+      "lng": -9.6165302
+    },
+    "Co Kildare": {
+      "lat": 53.2365396,
+      "lng": -6.7119331
+    },
+    "Co Longford": {
+      "lat": 53.7162546,
+      "lng": -7.7772668
+    },
+    "County Carlow": {
+      "lat": 52.8141887,
+      "lng": -6.9071517
+    },
+    "County Cork": {
+      "lat": 51.884413,
+      "lng": -8.5065601
+    },
+    "County Donegal": {
+      "lat": 54.8913262,
+      "lng": -7.7819086
+    },
+    "County Galway": {
+      "lat": 53.2842791,
+      "lng": -8.9528939
+    },
+    "County Kilkenny": {
+      "lat": 52.6436052,
+      "lng": -7.2497718
+    },
+    "County Leitrim": {
+      "lat": 54.0069703,
+      "lng": -8.0616156
+    },
+    "County Mayo": {
+      "lat": 53.845796,
+      "lng": -9.1868929
+    },
+    "County Monaghan": {
+      "lat": 54.148456,
+      "lng": -6.8460529
+    },
+    "County Offaly": {
+      "lat": 53.2443303,
+      "lng": -7.5666092
+    },
+    "County Roscommon": {
+      "lat": 53.6500566,
+      "lng": -8.18658
+    },
+    "County Sligo": {
+      "lat": 54.2601916,
+      "lng": -8.5276905
+    },
+    "County Tipperary": {
+      "lat": 52.6028881,
+      "lng": -7.9368667
+    },
+    "County Westmeath": {
+      "lat": 53.4838076,
+      "lng": -7.5794181
+    },
+    "County Wexford": {
+      "lat": 52.4648561,
+      "lng": -6.474586
+    },
+    "County Wicklow": {
+      "lat": 53.0311372,
+      "lng": -6.1379177
+    },
+    "Laois": {
+      "lat": 53.0382958,
+      "lng": -7.2972658
+    },
+    "Limerick": {
+      "lat": 52.6416763,
+      "lng": -8.6610868
+    },
+    "Louth": {
+      "lat": 53.8557329,
+      "lng": -6.3873436
+    },
+    "Meath": {
+      "lat": 53.5664135,
+      "lng": -6.6771644
+    },
+    "Waterford": {
+      "lat": 52.2349055,
+      "lng": -7.1790661
     },
     "": {
       "lat": 53.41291,
@@ -10618,6 +14270,46 @@
       "lat": 50.8476424,
       "lng": 4.3571696
     },
+    "Antwerp Province": {
+      "lat": 51.1973741,
+      "lng": 4.5382815
+    },
+    "East Flanders Province": {
+      "lat": 51.0269602,
+      "lng": 3.8239715
+    },
+    "Flemish Brabant Province": {
+      "lat": 50.890219,
+      "lng": 4.5756236
+    },
+    "Hainaut Province": {
+      "lat": 50.4814725,
+      "lng": 4.0711432
+    },
+    "Limburg Province": {
+      "lat": 50.9893376,
+      "lng": 5.4173735
+    },
+    "Liège Province": {
+      "lat": 50.6130727,
+      "lng": 5.5899116
+    },
+    "Luxembourg Province": {
+      "lat": 49.8797382,
+      "lng": 5.5763653
+    },
+    "Namur Province": {
+      "lat": 50.4063535,
+      "lng": 4.8446229
+    },
+    "Walloon Brabant Province": {
+      "lat": 50.6732638,
+      "lng": 4.5351373
+    },
+    "West Flanders Province": {
+      "lat": 51.0413151,
+      "lng": 3.138737
+    },
     "": {
       "lat": 50.503887,
       "lng": 4.469936
@@ -10687,6 +14379,10 @@
     "Hamburg": {
       "lat": 53.5488282,
       "lng": 9.987170299999999
+    },
+    "Free and Hanseatic City of Hamburg": {
+      "lat": 53.5522961,
+      "lng": 9.9929787
     },
     "": {
       "lat": 51.165691,
@@ -10799,6 +14495,390 @@
     "Occitanie": {
       "lat": 43.4636856,
       "lng": 2.1450245
+    },
+    "Ain": {
+      "lat": 46.1202676,
+      "lng": 5.3952315
+    },
+    "Aisne": {
+      "lat": 49.5237558,
+      "lng": 3.4446251
+    },
+    "Allier": {
+      "lat": 46.2867165,
+      "lng": 3.1405734
+    },
+    "Alpes-Maritimes": {
+      "lat": 43.6741423,
+      "lng": 7.1716408
+    },
+    "Alpes-de-Haute-Provence": {
+      "lat": 44.00375,
+      "lng": 5.9892961
+    },
+    "Ardennes": {
+      "lat": 49.7315089,
+      "lng": 4.701571
+    },
+    "Ardèche": {
+      "lat": 44.9055298,
+      "lng": 4.6295508
+    },
+    "Ariège": {
+      "lat": 43.0333431,
+      "lng": 1.5624098
+    },
+    "Aube": {
+      "lat": 48.3276434,
+      "lng": 4.0310503
+    },
+    "Aude": {
+      "lat": 43.1346722,
+      "lng": 2.4701787
+    },
+    "Aveyron": {
+      "lat": 44.3183132,
+      "lng": 2.5480889
+    },
+    "Bas-Rhin": {
+      "lat": 48.6074961,
+      "lng": 7.6799542
+    },
+    "Bouches-du-Rhône": {
+      "lat": 43.395288,
+      "lng": 5.317679
+    },
+    "Calvados": {
+      "lat": 49.1902669,
+      "lng": -0.2893339
+    },
+    "Cantal": {
+      "lat": 45.0276848,
+      "lng": 2.5547349
+    },
+    "Charente": {
+      "lat": 45.6880971,
+      "lng": 0.1157325
+    },
+    "Charente-Maritime": {
+      "lat": 45.8988198,
+      "lng": -0.9160781
+    },
+    "Cher": {
+      "lat": 47.0893371,
+      "lng": 2.4209881
+    },
+    "Corrèze": {
+      "lat": 45.2755912,
+      "lng": 1.7462713
+    },
+    "Cote d'Or": {
+      "lat": 47.3252619,
+      "lng": 4.9623421
+    },
+    "Creuse": {
+      "lat": 46.1492266,
+      "lng": 1.9630488
+    },
+    "Côtes-d'Armor": {
+      "lat": 48.5158475,
+      "lng": -2.7986119
+    },
+    "Deux-Sèvres": {
+      "lat": 46.5726353,
+      "lng": -0.3520932
+    },
+    "Dordogne": {
+      "lat": 45.0690803,
+      "lng": 0.7385431
+    },
+    "Doubs": {
+      "lat": 47.2434146,
+      "lng": 6.3283303
+    },
+    "Drôme": {
+      "lat": 44.7859756,
+      "lng": 4.9689157
+    },
+    "Essonne": {
+      "lat": 48.6476916,
+      "lng": 2.3400767
+    },
+    "Eure": {
+      "lat": 49.1323007,
+      "lng": 1.1265526
+    },
+    "Eure-et-Loir": {
+      "lat": 48.4617952,
+      "lng": 1.4051903
+    },
+    "Finistère": {
+      "lat": 48.2467355,
+      "lng": -4.1914367
+    },
+    "Gard": {
+      "lat": 43.899721,
+      "lng": 4.3104194
+    },
+    "Gers": {
+      "lat": 43.6600736,
+      "lng": 0.5776768
+    },
+    "Gironde": {
+      "lat": 44.8431253,
+      "lng": -0.5368977
+    },
+    "Haut-Rhin": {
+      "lat": 47.8472004,
+      "lng": 7.3233252
+    },
+    "Haute-Loire": {
+      "lat": 45.1914895,
+      "lng": 3.871141
+    },
+    "Haute-Marne": {
+      "lat": 48.0940039,
+      "lng": 5.2732608
+    },
+    "Haute-Saône": {
+      "lat": 47.6393132,
+      "lng": 6.1690745
+    },
+    "Haute-Vienne": {
+      "lat": 45.8429122,
+      "lng": 1.2282134
+    },
+    "Hautes-Alpes": {
+      "lat": 44.6036113,
+      "lng": 6.2193912
+    },
+    "Hautes-Pyrénées": {
+      "lat": 43.1908557,
+      "lng": 0.1057455
+    },
+    "Hauts-de-Seine": {
+      "lat": 48.8595924,
+      "lng": 2.2559929
+    },
+    "Hérault": {
+      "lat": 43.5473886,
+      "lng": 3.696329
+    },
+    "Ille-et-Vilaine": {
+      "lat": 48.1516316,
+      "lng": -1.6442979
+    },
+    "Indre": {
+      "lat": 46.8134787,
+      "lng": 1.6296602
+    },
+    "Indre-et-Loire": {
+      "lat": 47.3592563,
+      "lng": 0.7018254
+    },
+    "Isère": {
+      "lat": 45.3379104,
+      "lng": 5.5448354
+    },
+    "Jura": {
+      "lat": 46.7786194,
+      "lng": 5.6597226
+    },
+    "Landes": {
+      "lat": 43.8572637,
+      "lng": -0.9310016
+    },
+    "Loir-et-Cher": {
+      "lat": 47.5921695,
+      "lng": 1.3688099
+    },
+    "Loire": {
+      "lat": 45.6163569,
+      "lng": 4.2814127
+    },
+    "Loire-Atlantique": {
+      "lat": 47.2557638,
+      "lng": -1.6775206
+    },
+    "Loiret": {
+      "lat": 47.9195223,
+      "lng": 2.1706044
+    },
+    "Lot": {
+      "lat": 44.6220168,
+      "lng": 1.6323323
+    },
+    "Lot-et-Garonne": {
+      "lat": 44.3381689,
+      "lng": 0.5276217
+    },
+    "Lozère": {
+      "lat": 44.4806508,
+      "lng": 3.4181382
+    },
+    "Maine-et-Loire": {
+      "lat": 47.3603171,
+      "lng": -0.5955837
+    },
+    "Manche": {
+      "lat": 49.1705613,
+      "lng": -1.4108263
+    },
+    "Marne": {
+      "lat": 49.1062407,
+      "lng": 4.1202645
+    },
+    "Mayenne": {
+      "lat": 48.112075,
+      "lng": -0.6961274
+    },
+    "Meurthe et Moselle": {
+      "lat": 48.8080855,
+      "lng": 6.1183219
+    },
+    "Meuse": {
+      "lat": 48.9677828,
+      "lng": 5.3638499
+    },
+    "Morbihan": {
+      "lat": 47.7628808,
+      "lng": -2.944935
+    },
+    "Moselle": {
+      "lat": 49.1323367,
+      "lng": 6.4273658
+    },
+    "Nièvre": {
+      "lat": 47.1085035,
+      "lng": 3.2926125
+    },
+    "North": {
+      "lat": 50.5803277,
+      "lng": 3.1324736
+    },
+    "Oise": {
+      "lat": 49.3500882,
+      "lng": 2.4677117
+    },
+    "Orne": {
+      "lat": 48.5957117,
+      "lng": 0.0519117
+    },
+    "Paris": {
+      "lat": 48.8333405,
+      "lng": 2.4064631
+    },
+    "Pas-de-Calais": {
+      "lat": 50.534775,
+      "lng": 2.4272586
+    },
+    "Puy-de-Dôme": {
+      "lat": 45.7675939,
+      "lng": 3.1767308
+    },
+    "Pyrénées-Atlantiques": {
+      "lat": 43.377581,
+      "lng": -0.959596
+    },
+    "Pyrénées-Orientales": {
+      "lat": 42.6604199,
+      "lng": 2.8569824
+    },
+    "Rhône": {
+      "lat": 45.7597921,
+      "lng": 4.8339035
+    },
+    "Sarthe": {
+      "lat": 47.988768,
+      "lng": 0.2084188
+    },
+    "Savoy": {
+      "lat": 45.5717332,
+      "lng": 6.1156973
+    },
+    "Saône-et-Loire": {
+      "lat": 46.6053231,
+      "lng": 4.6357293
+    },
+    "Seine-Maritime": {
+      "lat": 49.5479486,
+      "lng": 0.8715158
+    },
+    "Seine-Saint-Denis": {
+      "lat": 48.911026,
+      "lng": 2.4525999
+    },
+    "Seine-et-Marne": {
+      "lat": 48.7237425,
+      "lng": 2.7550337
+    },
+    "Somme": {
+      "lat": 49.9450462,
+      "lng": 2.2454867
+    },
+    "South Corsica": {
+      "lat": 41.8050077,
+      "lng": 8.9208333
+    },
+    "Tarn": {
+      "lat": 43.7894073,
+      "lng": 2.1014221
+    },
+    "Tarn-et-Garonne": {
+      "lat": 44.0429606,
+      "lng": 1.2883428
+    },
+    "Territoire de Belfort": {
+      "lat": 47.6284118,
+      "lng": 6.8815813
+    },
+    "Upper Corsica": {
+      "lat": 42.5415895,
+      "lng": 9.3110438
+    },
+    "Upper Garonne": {
+      "lat": 43.5623143,
+      "lng": 1.3987208
+    },
+    "Upper Savoy": {
+      "lat": 46.0712284,
+      "lng": 6.3088797
+    },
+    "Val d'Oise": {
+      "lat": 49.0144017,
+      "lng": 2.2407998
+    },
+    "Val-de-Marne": {
+      "lat": 48.797864,
+      "lng": 2.4374841
+    },
+    "Var": {
+      "lat": 43.2909474,
+      "lng": 6.2025019
+    },
+    "Vaucluse": {
+      "lat": 43.9859995,
+      "lng": 4.9987287
+    },
+    "Vendée": {
+      "lat": 46.6881712,
+      "lng": -1.4372212
+    },
+    "Vienne": {
+      "lat": 46.608681,
+      "lng": 0.3980686
+    },
+    "Vosges": {
+      "lat": 48.1957273,
+      "lng": 6.5010742
+    },
+    "Yonne": {
+      "lat": 47.9387205,
+      "lng": 3.4881747
+    },
+    "Yvelines": {
+      "lat": 48.8648608,
+      "lng": 2.0118991
     },
     "": {
       "lat": 46.227638,
@@ -10946,6 +15026,370 @@
       "lat": 49.9444479,
       "lng": 16.2856916
     },
+    "Benešov District": {
+      "lat": 49.7750038,
+      "lng": 14.6834726
+    },
+    "Beroun District": {
+      "lat": 49.9026755,
+      "lng": 14.0343176
+    },
+    "Blansko District": {
+      "lat": 49.4316419,
+      "lng": 16.6506943
+    },
+    "Bruntál District": {
+      "lat": 50.0284935,
+      "lng": 17.5028989
+    },
+    "Břeclav District": {
+      "lat": 48.8484358,
+      "lng": 16.8111031
+    },
+    "Cesky Krumlov": {
+      "lat": 48.7815377,
+      "lng": 14.3650062
+    },
+    "Cheb District": {
+      "lat": 50.1032572,
+      "lng": 12.4380254
+    },
+    "Chomutov District": {
+      "lat": 50.4587293,
+      "lng": 13.3812044
+    },
+    "Chrudim District": {
+      "lat": 49.9023433,
+      "lng": 15.8227882
+    },
+    "Domažlice District": {
+      "lat": 49.5347595,
+      "lng": 12.9803553
+    },
+    "Děčín District": {
+      "lat": 50.797969,
+      "lng": 14.3108071
+    },
+    "Havlíčkův Brod District": {
+      "lat": 49.6605047,
+      "lng": 15.5679452
+    },
+    "Hodonín District": {
+      "lat": 48.9364506,
+      "lng": 17.1498086
+    },
+    "Hradec Králové District": {
+      "lat": 50.2285127,
+      "lng": 15.7289949
+    },
+    "Jablonec nad Nisou District": {
+      "lat": 50.7266143,
+      "lng": 15.194003
+    },
+    "Jeseník District": {
+      "lat": 50.2319918,
+      "lng": 17.2072518
+    },
+    "Jindřichův Hradec District": {
+      "lat": 49.1048639,
+      "lng": 15.0669277
+    },
+    "Jičín District": {
+      "lat": 50.3123634,
+      "lng": 15.6661792
+    },
+    "Kladno District": {
+      "lat": 50.1680237,
+      "lng": 14.1022595
+    },
+    "Klatovy District": {
+      "lat": 49.3353611,
+      "lng": 13.3828542
+    },
+    "Kroměříž District": {
+      "lat": 49.2965343,
+      "lng": 17.4151755
+    },
+    "Kutná Hora District": {
+      "lat": 49.8966353,
+      "lng": 15.2895479
+    },
+    "Liberec District": {
+      "lat": 50.7828764,
+      "lng": 14.9799214
+    },
+    "Litoměřice District": {
+      "lat": 50.4940971,
+      "lng": 14.1901396
+    },
+    "Louny District": {
+      "lat": 50.3235949,
+      "lng": 13.6541247
+    },
+    "Mesto Brno": {
+      "lat": 49.2257485,
+      "lng": 16.6224065
+    },
+    "Mladá Boleslav District": {
+      "lat": 50.4171871,
+      "lng": 14.9133477
+    },
+    "Most District": {
+      "lat": 50.5494244,
+      "lng": 13.6363493
+    },
+    "Mělník District": {
+      "lat": 50.3009284,
+      "lng": 14.4390673
+    },
+    "Nový Jičín District": {
+      "lat": 49.6371121,
+      "lng": 18.0692357
+    },
+    "Nymburk District": {
+      "lat": 50.1959136,
+      "lng": 15.0212616
+    },
+    "Náchod District": {
+      "lat": 50.4291529,
+      "lng": 16.1063056
+    },
+    "Okres Brno-venkov": {
+      "lat": 49.1517433,
+      "lng": 16.5342812
+    },
+    "Okres Frydek-Mistek": {
+      "lat": 49.6693103,
+      "lng": 18.4198553
+    },
+    "Okres Jihlava": {
+      "lat": 49.3958272,
+      "lng": 15.5908179
+    },
+    "Okres Karlovy Vary": {
+      "lat": 50.244325,
+      "lng": 12.881222
+    },
+    "Okres Karvina": {
+      "lat": 49.8537264,
+      "lng": 18.4496258
+    },
+    "Okres Kolin": {
+      "lat": 50.0433144,
+      "lng": 15.1097383
+    },
+    "Okres Ostrava-mesto": {
+      "lat": 49.8399126,
+      "lng": 18.2544192
+    },
+    "Okres Plzen-jih": {
+      "lat": 49.5731028,
+      "lng": 13.4258028
+    },
+    "Okres Plzen-mesto": {
+      "lat": 49.7437157,
+      "lng": 13.4085968
+    },
+    "Okres Plzen-sever": {
+      "lat": 49.8061128,
+      "lng": 13.2744363
+    },
+    "Okres Praha-vychod": {
+      "lat": 50.0901841,
+      "lng": 14.6450617
+    },
+    "Okres Praha-zapad": {
+      "lat": 50.0385311,
+      "lng": 14.3551367
+    },
+    "Okres Usti nad Labem": {
+      "lat": 50.6786288,
+      "lng": 14.03742
+    },
+    "Olomouc District": {
+      "lat": 49.6302376,
+      "lng": 17.2549495
+    },
+    "Opava District": {
+      "lat": 49.924301,
+      "lng": 17.9566393
+    },
+    "Pardubice District": {
+      "lat": 50.0346389,
+      "lng": 15.813095
+    },
+    "Pelhřimov District": {
+      "lat": 49.4767537,
+      "lng": 15.2510067
+    },
+    "Prachatice District": {
+      "lat": 48.9647756,
+      "lng": 14.0620826
+    },
+    "Praha 1": {
+      "lat": 50.0883,
+      "lng": 14.4124
+    },
+    "Praha 10": {
+      "lat": 50.0643,
+      "lng": 14.4684
+    },
+    "Praha 11": {
+      "lat": 50.0297,
+      "lng": 14.5107
+    },
+    "Praha 12": {
+      "lat": 50.0024,
+      "lng": 14.402
+    },
+    "Praha 13": {
+      "lat": 50.048,
+      "lng": 14.3392
+    },
+    "Praha 16": {
+      "lat": 49.9777,
+      "lng": 14.3897
+    },
+    "Praha 17": {
+      "lat": 50.0667,
+      "lng": 14.298
+    },
+    "Praha 19": {
+      "lat": 50.1342,
+      "lng": 14.5586
+    },
+    "Praha 2": {
+      "lat": 50.0766,
+      "lng": 14.4203
+    },
+    "Praha 20": {
+      "lat": 50.116,
+      "lng": 14.6209
+    },
+    "Praha 21": {
+      "lat": 50.0954,
+      "lng": 14.6626
+    },
+    "Praha 22": {
+      "lat": 50.0348,
+      "lng": 14.6018
+    },
+    "Praha 5": {
+      "lat": 50.0679,
+      "lng": 14.3806
+    },
+    "Praha 6": {
+      "lat": 50.1023,
+      "lng": 14.3568
+    },
+    "Praha 9": {
+      "lat": 50.1202,
+      "lng": 14.4976
+    },
+    "Prostějov District": {
+      "lat": 49.454775,
+      "lng": 17.0805807
+    },
+    "Písek District": {
+      "lat": 49.338917,
+      "lng": 14.1847058
+    },
+    "Přerov District": {
+      "lat": 49.4803017,
+      "lng": 17.5707351
+    },
+    "Příbram District": {
+      "lat": 49.6920467,
+      "lng": 14.1256712
+    },
+    "Rakovník District": {
+      "lat": 50.1697899,
+      "lng": 13.8256684
+    },
+    "Rokycany District": {
+      "lat": 49.76911,
+      "lng": 13.6450782
+    },
+    "Rychnov nad Kněžnou District": {
+      "lat": 50.2023335,
+      "lng": 16.2009591
+    },
+    "Semily District": {
+      "lat": 50.6295318,
+      "lng": 15.3406636
+    },
+    "Sokolov District": {
+      "lat": 50.1798257,
+      "lng": 12.652905
+    },
+    "Strakonice District": {
+      "lat": 49.2773736,
+      "lng": 13.9332851
+    },
+    "Svitavy District": {
+      "lat": 49.7647348,
+      "lng": 16.4166929
+    },
+    "Tachov District": {
+      "lat": 49.7718809,
+      "lng": 12.7857804
+    },
+    "Teplice District": {
+      "lat": 50.621086,
+      "lng": 13.8083758
+    },
+    "Trutnov District": {
+      "lat": 50.5456451,
+      "lng": 15.8453003
+    },
+    "Tábor District": {
+      "lat": 49.3827805,
+      "lng": 14.6820247
+    },
+    "Třebíč District": {
+      "lat": 49.1824753,
+      "lng": 15.901189
+    },
+    "Uherské Hradiště District": {
+      "lat": 49.0462616,
+      "lng": 17.5258564
+    },
+    "Vsetín District": {
+      "lat": 49.4018463,
+      "lng": 18.0336387
+    },
+    "Vyškov District": {
+      "lat": 49.1958779,
+      "lng": 16.9394317
+    },
+    "Zlín District": {
+      "lat": 49.2184889,
+      "lng": 17.6805158
+    },
+    "Znojmo District": {
+      "lat": 48.8765148,
+      "lng": 16.1617315
+    },
+    "Ústí nad Orlicí District": {
+      "lat": 49.9714996,
+      "lng": 16.4633034
+    },
+    "Česká Lípa District": {
+      "lat": 50.688713,
+      "lng": 14.5953819
+    },
+    "České Budějovice District": {
+      "lat": 48.9735621,
+      "lng": 14.4733206
+    },
+    "Šumperk District": {
+      "lat": 49.9575554,
+      "lng": 16.965941
+    },
+    "Žďár nad Sázavou District": {
+      "lat": 49.4679574,
+      "lng": 16.0411207
+    },
     "": {
       "lat": 49.817492,
       "lng": 15.472962
@@ -10979,6 +15423,10 @@
     "Castello di Acquaviva": {
       "lat": 43.945153,
       "lng": 12.4179988
+    },
+    "Castello di Domagnano": {
+      "lat": 43.9458,
+      "lng": 12.4666
     },
     "": {
       "lat": 43.94236,
@@ -11087,6 +15535,30 @@
     "Brčko": {
       "lat": 44.8726563,
       "lng": 18.8106276
+    },
+    "Canton 10": {
+      "lat": 43.3426,
+      "lng": 17.811
+    },
+    "Central Bosnia Canton": {
+      "lat": 44.0581,
+      "lng": 17.4526
+    },
+    "Sarajevo Canton": {
+      "lat": 43.8453,
+      "lng": 18.3592
+    },
+    "Tuzla Canton": {
+      "lat": 44.5042295,
+      "lng": 18.526815
+    },
+    "Una-Sana Canton": {
+      "lat": 44.8181,
+      "lng": 15.872
+    },
+    "Zenica-Doboj Canton": {
+      "lat": 44.1332,
+      "lng": 18.1244
     },
     "": {
       "lat": 43.915886,
@@ -11925,6 +16397,14 @@
     "Obcina Skocjan": {
       "lat": 45.9072257,
       "lng": 15.292258
+    },
+    "Dornava": {
+      "lat": 46.4755,
+      "lng": 16.0032
+    },
+    "Ljubno": {
+      "lat": 46.3437,
+      "lng": 14.8306
     },
     "": {
       "lat": 46.151241,
@@ -13082,6 +17562,18 @@
       "lat": 21.9329515,
       "lng": -78.5660852
     },
+    "Mayabeque": {
+      "lat": 22.7844,
+      "lng": -81.9149
+    },
+    "Sancti Spíritus Province": {
+      "lat": 21.9252,
+      "lng": -79.4455
+    },
+    "Villa Clara Province": {
+      "lat": 22.3142,
+      "lng": -79.6532
+    },
     "": {
       "lat": 21.521757,
       "lng": -77.781167
@@ -13326,6 +17818,10 @@
       "lat": 17.2350612,
       "lng": -62.6442284
     },
+    "Saint John Capesterre": {
+      "lat": 17.3823,
+      "lng": -62.7702
+    },
     "": {
       "lat": 17.357822,
       "lng": -62.782998
@@ -13363,6 +17859,10 @@
     "Saint Patrick": {
       "lat": 15.2811117,
       "lng": -61.29186180000001
+    },
+    "Saint Paul": {
+      "lat": 15.3705,
+      "lng": -61.4051
     },
     "": {
       "lat": 15.414999,
@@ -13584,6 +18084,10 @@
       "lat": 13.7682,
       "lng": -88.1291387
     },
+    "Departamento de Cabanas": {
+      "lat": 13.8517,
+      "lng": -88.8464
+    },
     "": {
       "lat": 13.794185,
       "lng": -88.89653
@@ -13673,6 +18177,10 @@
     "Chimaltenango": {
       "lat": 14.6589734,
       "lng": -90.8245242
+    },
+    "Departamento de Retalhuleu": {
+      "lat": 14.5411,
+      "lng": -91.6808
     },
     "": {
       "lat": 15.783471,
@@ -14239,6 +18747,10 @@
     "Embera-Wounaan": {
       "lat": 8.3766983,
       "lng": -77.6536125
+    },
+    "Provincia de Los Santos": {
+      "lat": 7.8532543,
+      "lng": -80.3447883
     },
     "": {
       "lat": 8.537981,
@@ -14881,6 +19393,258 @@
     "": {
       "lat": 1.3214412,
       "lng": 103.7954157
+    }
+  },
+  "AI": {
+    "": {
+      "lat": 18.2168434,
+      "lng": -63.050478
+    }
+  },
+  "AQ": {
+    "": {
+      "lat": -84.9031692,
+      "lng": 15.1394338
+    }
+  },
+  "AW": {
+    "": {
+      "lat": 12.4980492,
+      "lng": -69.9869257
+    }
+  },
+  "AX": {
+    "": {
+      "lat": 60.1126786,
+      "lng": 19.9422257
+    }
+  },
+  "BL": {
+    "": {
+      "lat": 17.8981101,
+      "lng": -62.8381094
+    }
+  },
+  "BV": {
+    "": {
+      "lat": -54.43,
+      "lng": 3.4025
+    }
+  },
+  "CC": {
+    "": {
+      "lat": -12.1619512,
+      "lng": 96.8537283
+    }
+  },
+  "CK": {
+    "": {
+      "lat": -20.9073493,
+      "lng": -159.7694634
+    }
+  },
+  "CW": {
+    "": {
+      "lat": 12.1459296,
+      "lng": -68.9382997
+    }
+  },
+  "CX": {
+    "": {
+      "lat": -10.4699229,
+      "lng": 105.6685645
+    }
+  },
+  "EH": {
+    "": {
+      "lat": 24.5997282,
+      "lng": -13.0035211
+    }
+  },
+  "FK": {
+    "": {
+      "lat": -51.7229138,
+      "lng": -58.3589463
+    }
+  },
+  "FO": {
+    "": {
+      "lat": 62.0203845,
+      "lng": -6.9030509
+    }
+  },
+  "GF": {
+    "": {
+      "lat": 4.8060197,
+      "lng": -52.7449057
+    }
+  },
+  "GG": {
+    "": {
+      "lat": 49.4350284,
+      "lng": -2.5689715
+    }
+  },
+  "GI": {
+    "": {
+      "lat": 36.1333447,
+      "lng": -5.3496128
+    }
+  },
+  "GP": {
+    "": {
+      "lat": 16.2230654,
+      "lng": -61.5394136
+    }
+  },
+  "GS": {
+    "": {
+      "lat": -56,
+      "lng": -33
+    }
+  },
+  "GU": {
+    "": {
+      "lat": 13.4750081,
+      "lng": 144.7988829
+    }
+  },
+  "HM": {
+    "": {
+      "lat": -53.1171,
+      "lng": 73.5095
+    }
+  },
+  "IM": {
+    "": {
+      "lat": 54.2062865,
+      "lng": -4.5433426
+    }
+  },
+  "IO": {
+    "": {
+      "lat": -6,
+      "lng": 72
+    }
+  },
+  "JE": {
+    "": {
+      "lat": 49.1798246,
+      "lng": -2.0987498
+    }
+  },
+  "KY": {
+    "": {
+      "lat": 19.3744169,
+      "lng": -81.0912185
+    }
+  },
+  "MC": {
+    "": {
+      "lat": 43.7315588,
+      "lng": 7.4152502
+    }
+  },
+  "MF": {
+    "": {
+      "lat": 18.0665682,
+      "lng": -63.0731392
+    }
+  },
+  "MG": {
+    "": {
+      "lat": -19.0582808,
+      "lng": 47.5281887
+    }
+  },
+  "MO": {
+    "": {
+      "lat": 22.1839024,
+      "lng": 113.5573573
+    }
+  },
+  "MQ": {
+    "": {
+      "lat": 14.6180064,
+      "lng": -61.0190216
+    }
+  },
+  "MS": {
+    "": {
+      "lat": 16.7346618,
+      "lng": -62.2076763
+    }
+  },
+  "NF": {
+    "": {
+      "lat": -29.0401393,
+      "lng": 167.9566276
+    }
+  },
+  "NU": {
+    "": {
+      "lat": -19.0393652,
+      "lng": -169.8888454
+    }
+  },
+  "PN": {
+    "": {
+      "lat": -25.064542,
+      "lng": -130.0918749
+    }
+  },
+  "PR": {
+    "": {
+      "lat": 18.3012187,
+      "lng": -66.2875116
+    }
+  },
+  "RE": {
+    "": {
+      "lat": -21.0658337,
+      "lng": 55.4653615
+    }
+  },
+  "SX": {
+    "": {
+      "lat": 18.0329306,
+      "lng": -63.0563327
+    }
+  },
+  "TC": {
+    "": {
+      "lat": 21.6982503,
+      "lng": -71.7273024
+    }
+  },
+  "TF": {
+    "": {
+      "lat": -44.9043449,
+      "lng": 67.8853059
+    }
+  },
+  "VA": {
+    "": {
+      "lat": 41.8992878,
+      "lng": 12.4494903
+    }
+  },
+  "VG": {
+    "": {
+      "lat": 18.4589621,
+      "lng": -64.5520763
+    }
+  },
+  "XK": {
+    "": {
+      "lat": 42.6503137,
+      "lng": 21.147767
+    }
+  },
+  "YT": {
+    "": {
+      "lat": -12.8097677,
+      "lng": 45.200436
     }
   }
 }

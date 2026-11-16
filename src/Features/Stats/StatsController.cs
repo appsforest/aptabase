@@ -326,14 +326,20 @@ public class StatsController : Controller
             app_id = query.AppId,
         }, cancellationToken);
 
+        // Points without a known location would otherwise be drawn at 0,0 in the middle of the map
+        var points = new List<LiveGeoDataPoint>();
         foreach (var row in rows)
         {
-            var (lat, lng) = _geodb.GetLatLng(row.CountryCode, row.RegionName);
-            row.Latitude = lat;
-            row.Longitude = lng;
+            var coordinates = _geodb.GetLatLng(row.CountryCode, row.RegionName);
+            if (coordinates == null)
+                continue;
+
+            row.Latitude = coordinates.Value.Latitude;
+            row.Longitude = coordinates.Value.Longitude;
+            points.Add(row);
         }
 
-        return Ok(rows);
+        return Ok(points);
     }
 
     [HttpGet("/api/_stats/live-sessions")]
