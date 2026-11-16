@@ -22,5 +22,6 @@
       "@features/*": ["./webapp/features/*"]
     }
   },
+  "include": ["webapp"],
   "references": [{ "path": "./tsconfig.node.json" }]
 }

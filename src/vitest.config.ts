@@ -10,10 +10,10 @@ export default defineConfig({
   },
   resolve: {
     alias: [
-      { find: "@components", replacement: path.resolve(__dirname, "./webapp/components") },
-      { find: "@fns", replacement: path.resolve(__dirname, "./webapp/fns") },
-      { find: "@hooks", replacement: path.resolve(__dirname, "./webapp/hooks") },
-      { find: "@features", replacement: path.resolve(__dirname, "./webapp/features") },
+      { find: "@components", replacement: path.resolve(import.meta.dirname, "./webapp/components") },
+      { find: "@fns", replacement: path.resolve(import.meta.dirname, "./webapp/fns") },
+      { find: "@hooks", replacement: path.resolve(import.meta.dirname, "./webapp/hooks") },
+      { find: "@features", replacement: path.resolve(import.meta.dirname, "./webapp/features") },
     ],
   },
 });

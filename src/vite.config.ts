@@ -2,7 +2,7 @@ import react from "@vitejs/plugin-react-swc";
 import path from "path";
 import { defineConfig } from "vite";
 import mkcert from "vite-plugin-mkcert";
-const pkg = require("./package.json");
+import pkg from "./package.json" with { type: "json" };
 
 // https://vitejs.dev/config/
 export default defineConfig({
@@ -13,11 +13,13 @@ export default defineConfig({
   publicDir: "webapp/public",
   build: {
     outDir: "wwwroot",
-    rollupOptions: {
+    rolldownOptions: {
       output: {
-        manualChunks: {
-          react: ["react", "react-router-dom", "react-dom"],
-          chartjs: ["chart.js", "chartjs-plugin-annotation"],
+        codeSplitting: {
+          groups: [
+            { name: "react", test: /node_modules[\\/](react|react-dom|react-router|react-router-dom|scheduler)[\\/]/ },
+            { name: "chartjs", test: /node_modules[\\/](chart\.js|chartjs-plugin-annotation|@kurkle)[\\/]/ },
+          ],
         },
       },
     },
@@ -25,7 +27,6 @@ export default defineConfig({
   server: {
     host: '0.0.0.0',
     port: 3000,
-    https: true,
     headers: {
       "Content-Security-Policy": `default-src 'self' 'unsafe-inline'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self'; connect-src https://raw.githubusercontent.com wss://localhost:3000 https://localhost:3000`,
     },
@@ -52,19 +53,19 @@ export default defineConfig({
     alias: [
       {
         find: "@components",
-        replacement: path.resolve(__dirname, "./webapp/components"),
+        replacement: path.resolve(import.meta.dirname, "./webapp/components"),
       },
       {
         find: "@fns",
-        replacement: path.resolve(__dirname, "./webapp/fns"),
+        replacement: path.resolve(import.meta.dirname, "./webapp/fns"),
       },
       {
         find: "@hooks",
-        replacement: path.resolve(__dirname, "./webapp/hooks"),
+        replacement: path.resolve(import.meta.dirname, "./webapp/hooks"),
       },
       {
         find: "@features",
-        replacement: path.resolve(__dirname, "./webapp/features"),
+        replacement: path.resolve(import.meta.dirname, "./webapp/features"),
       },
     ],
   },
