@@ -4,11 +4,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Aptabase is an open-source privacy-first analytics platform for Mobile, Desktop, and Web apps. It's built as a hybrid .NET 8 backend with a React/TypeScript frontend, using a monolithic architecture where both frontend and backend code live in the `src/` directory.
+Aptabase is an open-source privacy-first analytics platform for Mobile, Desktop, and Web apps. It's built as a hybrid .NET 11 backend with a React/TypeScript frontend, using a monolithic architecture where both frontend and backend code live in the `src/` directory.
 
 ## Tech Stack
 
-**Backend (.NET 8)**
+**Backend (.NET 11)**
 - ASP.NET Core with minimal API/controllers
 - PostgreSQL (primary database) via Npgsql and Dapper
 - ClickHouse or Tinybird (analytics data storage)

@@ -1,4 +1,5 @@
 using MimeKit;
+using MailKit;
 using MailKit.Net.Smtp;
 
 namespace Aptabase.Features.Notification;
@@ -27,7 +28,7 @@ public class SmtpEmailClient : IEmailClient
         msg.To.Add(new MailboxAddress("", to));
         msg.Subject = subject;
         msg.Body = new TextPart("html") { Text = body };
-        await smtp.SendAsync(msg, cancellationToken);
+        await smtp.SendAsync(new SendRequest(msg), cancellationToken);
         await smtp.DisconnectAsync(true, cancellationToken);
     }
 

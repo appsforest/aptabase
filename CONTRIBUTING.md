@@ -1,6 +1,6 @@
 ## Setting up a development environment
 
-1. Install [.NET 7 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
+1. Install [.NET 11 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/11.0)
 2. Install [Node.js](https://nodejs.org/en/download/)
 3. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 4. Clone the repo
