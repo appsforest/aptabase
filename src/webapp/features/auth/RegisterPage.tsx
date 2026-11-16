@@ -1,4 +1,4 @@
-import { requestRegisterLink } from "@features/auth";
+import { requestRegisterLink, useOAuthProviders } from "@features/auth";
 import { Page } from "@components/Page";
 import { useState } from "react";
 import { Link } from "react-router-dom";
@@ -7,7 +7,6 @@ import { LegalNotice } from "./LegalNotice";
 import { RegionSwitch } from "./RegionSwitch";
 import { SignInWithGitHub } from "./SignInWithGitHub";
 import { SignInWithGoogle } from "./SignInWithGoogle";
-import { isOAuthEnabled } from "@features/env";
 import { Logo } from "./Logo";
 import { Button } from "@components/Button";
 import { TextInput } from "@components/TextInput";
@@ -40,6 +39,9 @@ export function Component() {
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<FormStatus>("idle");
 
+  const providers = useOAuthProviders();
+  const showOAuth = providers.github || providers.google;
+
   const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     setStatus("loading");
@@ -58,11 +60,11 @@ export function Component() {
       </div>
       <div className="mt-8 sm:mx-auto sm:w-full sm:max-w-md">
         <div className="py-8 px-4 sm:rounded-lg sm:px-10">
-          {isOAuthEnabled && (
+          {showOAuth && (
             <>
               <div className="space-y-2">
-                <SignInWithGitHub />
-                <SignInWithGoogle />
+                {providers.github && <SignInWithGitHub />}
+                {providers.google && <SignInWithGoogle />}
               </div>
               <div className="relative my-4">
                 <div className="absolute inset-0 flex items-center" aria-hidden="true">

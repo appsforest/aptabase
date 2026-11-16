@@ -1,5 +1,5 @@
 # Server Build
-FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/sdk:8.0 AS server
+FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/sdk:10.0 AS server
 WORKDIR /work/src
 
 COPY ./src/Aptabase.csproj /work/src
@@ -14,7 +14,7 @@ COPY ./src /work/src
 RUN dotnet publish "Aptabase.csproj" -a $TARGETARCH -c Release -o /work/publish /p:UseAppHost=false
 
 # WebApp Build
-FROM node:18 AS webapp
+FROM node:22 AS webapp
 WORKDIR /work
 
 COPY ./src/package.json ./src/package-lock.json ./
@@ -24,7 +24,7 @@ COPY ./src ./
 RUN npm run build
 
 # Final
-FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS final
+FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS final
 WORKDIR /app
 
 COPY --from=server /work/publish .

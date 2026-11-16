@@ -59,6 +59,9 @@ public class EnvSettings
     // Variable Name: SMTP_FROM_ADDRESS
     public string SmtpFromAddress { get; private set; } = "";
 
+    // OAuth will be enabled if at least one pair is configured.
+    // Set this callback: https://YOUR_BASE_URL/api/_auth/github/callback
+
     // The GitHub Client ID for OAuth
     // Variable Name: OAUTH_GITHUB_CLIENT_ID
     public string OAuthGitHubClientId { get; private set; } = "";
@@ -85,6 +88,10 @@ public class EnvSettings
     public string LemonSqueezySigningSecret { get; private set; } = "";
     public string EtcDirectoryPath { get; private set; } = "";
 
+    // Whether per-app error-reporting quota enforcement is active.
+    // Variable Name: ERROR_QUOTA_ENABLED (default: false). Not yet enabled.
+    public bool ErrorQuotaEnabled { get; private set; }
+
     public static EnvSettings Load()
     {
         var isDevelopment = Environment.GetEnvironmentVariable("ASPNETCORE_ENVIRONMENT") == "Development";
@@ -96,12 +103,12 @@ public class EnvSettings
         {
             IsDevelopment = isDevelopment,
             Region = region,
-            SelfBaseUrl = MustGet("BASE_URL"),
+            SelfBaseUrl = NormalizeBaseUrl(MustGet("BASE_URL")),
             ConnectionString = GetOrNull("ConnectionStrings__postgresdb") ?? MustGet("DATABASE_URL"),
             ClickHouseConnectionString = GetOrNull("ConnectionStrings__clickhousedb") ?? Get("CLICKHOUSE_URL"),
             TinybirdBaseUrl = Get("TINYBIRD_BASE_URL"),
             TinybirdToken = Get("TINYBIRD_TOKEN"),
-            AuthSecret = Encoding.ASCII.GetBytes(MustGet("AUTH_SECRET")),
+            AuthSecret = Encoding.ASCII.GetBytes(ValidateAuthSecret(MustGet("AUTH_SECRET"), isDevelopment)),
             LemonSqueezyApiKey = Get("LEMONSQUEEZY_API_KEY"),
             LemonSqueezySigningSecret = Get("LEMONSQUEEZY_SIGNING_SECRET"),
 
@@ -119,13 +126,44 @@ public class EnvSettings
 
             // On the container, the etc directory is mounted at ./etc
             // But during development, it's at ../etc
-            EtcDirectoryPath = Directory.Exists("./etc") ? "./etc" : "../etc"
+            EtcDirectoryPath = Directory.Exists("./etc") ? "./etc" : "../etc",
+
+            ErrorQuotaEnabled = GetBool("ERROR_QUOTA_ENABLED")
         };
     }
 
     private EnvSettings()
     {
 
+    }
+
+    // Minimum length of AUTH_SECRET in bytes. It is the HMAC-SHA256 key that signs
+    // sign-in and registration links, so it must carry at least 256 bits of entropy.
+    public const int MinAuthSecretLength = 32;
+
+    // AUTH_SECRET values that have been published as examples. Anyone who knows one of
+    // these can mint a valid sign-in link for any e-mail address, so a server must
+    // refuse to start with them. The first one shipped in aptabase/self-hosting's
+    // docker-compose.yml and was copied into several third-party deployment templates.
+    private static readonly string[] KnownExampleAuthSecrets =
+    {
+        "c4rI4x8kz5DgKJ1is5Eiu9bNncSQ6ROD",
+        "E9F5C811CD74B9A3921A5DB502C0EDBE64B746000663AF04D91C249687FA969B",
+    };
+
+    public static string ValidateAuthSecret(string value, bool isDevelopment)
+    {
+        var secret = value.Trim();
+
+        if (secret.Length < MinAuthSecretLength)
+            throw new Exception($"AUTH_SECRET must be at least {MinAuthSecretLength} characters long. Generate one with: openssl rand -base64 32");
+
+        // Developers copy launchSettings.example.json as-is, so the example value is
+        // tolerated when ASPNETCORE_ENVIRONMENT=Development. Everywhere else it is refused.
+        if (!isDevelopment && KnownExampleAuthSecrets.Any(known => string.Equals(known, secret, StringComparison.Ordinal)))
+            throw new Exception("AUTH_SECRET is set to a publicly known example value, which lets anyone sign in as any user. Generate your own with: openssl rand -base64 32");
+
+        return secret;
     }
 
     private static string? GetOrNull(string name)
@@ -146,8 +184,32 @@ public class EnvSettings
         return 0;
     }
 
+    private static bool GetBool(string name)
+    {
+        var value = Environment.GetEnvironmentVariable(name) ?? "";
+        return bool.TryParse(value, out var result) && result;
+    }
+
     private static string MustGet(string name)
     {
         return Environment.GetEnvironmentVariable(name) ?? throw new Exception($"Missing {name} environment variable");
+    }
+
+    private static string NormalizeBaseUrl(string baseUrl)
+    {
+        var value = baseUrl.Trim().TrimEnd('/');
+        if (string.IsNullOrWhiteSpace(value))
+            throw new Exception("BASE_URL must not be empty, e.g. https://analytics.yourdomain.com");
+
+        if (!value.StartsWith("http://", StringComparison.OrdinalIgnoreCase) &&
+            !value.StartsWith("https://", StringComparison.OrdinalIgnoreCase))
+        {
+            value = $"https://{value}";
+        }
+
+        if (!Uri.TryCreate(value, UriKind.Absolute, out _))
+            throw new Exception("BASE_URL must be an absolute URL, e.g. https://analytics.yourdomain.com");
+
+        return value;
     }
 }

@@ -27,5 +27,4 @@ export const hourCycle = getUserHourCycle();
 export const isDevelopment = import.meta.env.DEV;
 export const region: string | undefined = regions[window.location.hostname];
 export const isManagedCloud = !!region;
-export const isOAuthEnabled = isManagedCloud || isDevelopment;
 export const isBillingEnabled = isManagedCloud || isDevelopment;

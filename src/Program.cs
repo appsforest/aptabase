@@ -6,6 +6,8 @@ using Aptabase.Features.Authentication;
 using Aptabase.Features.Billing;
 using Aptabase.Features.Billing.LemonSqueezy;
 using Aptabase.Features.Blob;
+using Aptabase.Features.ErrorReporting;
+using Aptabase.Features.ErrorReporting.Buffer;
 using Aptabase.Features.GeoIP;
 using Aptabase.Features.Ingestion;
 using Aptabase.Features.Ingestion.Buffer;
@@ -91,6 +93,16 @@ public partial class Program
         builder.Services.AddRateLimiter(c =>
         {
             c.RejectionStatusCode = 429;
+            c.OnRejected = (ctx, _) =>
+            {
+                var http = ctx.HttpContext;
+                http.RequestServices.GetRequiredService<IRejectionStats>().Record(
+                    "rate_limit",
+                    http.Request.Headers["App-Key"],
+                    http.ResolveClientIpAddress(),
+                    http.Request.Headers.UserAgent);
+                return ValueTask.CompletedTask;
+            };
 
             c.AddPolicy("SignUp", httpContext => RateLimitPartition.GetFixedWindowLimiter(
                 httpContext.ResolveClientIpAddress(),
@@ -143,9 +155,16 @@ public partial class Program
         builder.Services.AddSingleton<IUserHasher, DailyUserHasher>();
         builder.Services.AddSingleton<IAuthTokenManager, AuthTokenManager>();
         builder.Services.AddSingleton<IIngestionCache, IngestionCache>();
+        builder.Services.AddSingleton<IRejectionStats, RejectionStats>();
+        builder.Services.AddHostedService<RejectionStatsReporter>();
         builder.Services.AddSingleton<IBlobService, DatabaseBlobService>();
         builder.Services.AddSingleton<IEventBuffer, InMemoryEventBuffer>();
+        builder.Services.AddSingleton<IErrorBuffer, InMemoryErrorBuffer>();
+        builder.Services.AddSingleton<IPiiSanitizer, PiiSanitizer>();
         builder.Services.AddHostedService<EventBackgroundWritter>();
+        builder.Services.AddHostedService<ErrorBackgroundWritter>();
+        if (appEnv.ErrorQuotaEnabled)
+            builder.Services.AddHostedService<ResetErrorCountCronJob>();
         builder.Services.AddHostedService<PurgeDailySaltsCronJob>();
 
         if (appEnv.IsBillingEnabled)
@@ -166,11 +185,15 @@ public partial class Program
             builder.Services.AddSingleton<IClickHouseMigrationRunner, ClickHouseMigrationRunner>();
             builder.Services.AddSingleton<IQueryClient, ClickHouseQueryClient>();
             builder.Services.AddSingleton<IIngestionClient, ClickHouseIngestionClient>();
+            builder.Services.AddSingleton<IErrorIngestionClient, ClickHouseErrorIngestionClient>();
+            builder.Services.AddSingleton<IErrorQueryClient, ClickHouseErrorQueryClient>();
         }
         else
         {
             builder.Services.AddSingleton<IQueryClient, TinybirdQueryClient>();
             builder.Services.AddSingleton<IIngestionClient, TinybirdIngestionClient>();
+            builder.Services.AddSingleton<IErrorIngestionClient, TinybirdErrorIngestionClient>();
+            builder.Services.AddSingleton<IErrorQueryClient, TinybirdErrorQueryClient>();
             builder.Services.AddHttpClient("Tinybird", client =>
             {
                 client.BaseAddress = new Uri(appEnv.TinybirdBaseUrl);

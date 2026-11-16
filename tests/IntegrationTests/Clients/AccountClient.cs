@@ -1,5 +1,5 @@
 using System.Net;
-using FluentAssertions;
+using AwesomeAssertions;
 using Aptabase.Features.Apps;
 using Aptabase.Features.Stats;
 
@@ -34,6 +34,11 @@ public class AccountClient
         return app ?? throw new Exception("No app found");
     }
 
+    public async Task<HttpResponseMessage> Get(string url)
+    {
+        return await _client.GetAsync(url);
+    }
+
     public async Task<HttpResponseMessage> GetKeyMetrics(string appId, string period)
     {
         return await _client.GetAsync($"/api/_stats/metrics?buildMode=release&period={period}&appId={appId}");
@@ -43,6 +48,16 @@ public class AccountClient
     {
         var metrics = await _client.GetFromJsonAsync<KeyMetrics>($"/api/_stats/metrics?buildMode=release&period={period}&appId={appId}");
         return metrics?.Current.Events ?? 0;
+    }
+
+    public async Task<HttpResponseMessage> GetErrors(string appId)
+    {
+        return await _client.GetAsync($"/api/v0/apps/{appId}/errors?buildMode=release");
+    }
+
+    public async Task<HttpResponseMessage> GetErrorById(string appId, string errorId)
+    {
+        return await _client.GetAsync($"/api/v0/apps/{appId}/errors/{errorId}?buildMode=release");
     }
 
     public async Task<SessionTimeline?> GetSessionTimeline(string appId, object sessionId)

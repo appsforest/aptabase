@@ -56,7 +56,8 @@ public class ClickHouseQueryClient : IQueryClient
     {
         return value switch
         {
-            string[] s => string.Join("','", s),
+            string[] s => string.Join("','", s.Select(ClickHouseSql.Escape)),
+            string str => ClickHouseSql.Escape(str),
             DateTime d => d.ToString("yyyy-MM-dd HH:mm:ss"),
             null => null,
             _ => $"{value}",
