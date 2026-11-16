@@ -19,7 +19,7 @@ export function Metric(props: Props) {
   const TooltipOnOverflow = (
     <TooltipProvider delayDuration={0}>
       <Tooltip>
-        <TooltipContent>{props.current}</TooltipContent>
+        <TooltipContent>{Math.round(props.current)}</TooltipContent>
         <TooltipTrigger>{formatNumber(props.current, props.format)}</TooltipTrigger>
       </Tooltip>
     </TooltipProvider>
