@@ -1,7 +1,9 @@
-import { Link, useSearchParams } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { IconX } from "@tabler/icons-react";
 import { Country } from "./dashboard/Country";
+import { Language } from "./dashboard/Language";
 import { OS } from "./dashboard/OS";
+import { useDashboardFilters } from "./use-dashboard-filters";
 
 type ChipProps = {
   children: React.ReactNode;
@@ -32,11 +34,7 @@ function FilterChip(props: ChipProps) {
 }
 
 export function CurrentFilters() {
-  const [searchParams] = useSearchParams();
-  const countryCode = searchParams.get("countryCode") || "";
-  const appVersion = searchParams.get("appVersion") || "";
-  const eventName = searchParams.get("eventName") || "";
-  const osName = searchParams.get("osName") || "";
+  const { countryCode, appVersion, eventName, osName, language } = useDashboardFilters();
 
   return (
     <div className="flex items-center gap-2 flex-wrap">
@@ -60,6 +58,11 @@ export function CurrentFilters() {
       {countryCode && (
         <FilterChip removeProperty="countryCode">
           <Country countryCode={countryCode} />
+        </FilterChip>
+      )}
+      {language && (
+        <FilterChip removeProperty="language">
+          <Language locale={language} />
         </FilterChip>
       )}
     </div>

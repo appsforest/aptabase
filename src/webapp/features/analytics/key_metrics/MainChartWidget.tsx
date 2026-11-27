@@ -5,10 +5,10 @@ import { formatNumber } from "@fns/format-number";
 import { useQuery } from "@tanstack/react-query";
 import { useAtomValue } from "jotai";
 import { useEffect, useState } from "react";
-import { useSearchParams } from "react-router-dom";
 import { dateFilterValuesAtom } from "../../../atoms/date-atoms";
 import { alignToPeriods, getPartialPeriods } from "../chart-periods";
 import { Granularity, periodicStats } from "../query";
+import { useDashboardFilters } from "../use-dashboard-filters";
 import { KeyMetrics } from "./KeyMetrics";
 import { MetricsChart } from "./MetricsChart";
 
@@ -42,14 +42,10 @@ function TooltipContent(props: {
 
 export function MainChartWidget(props: Props) {
   const { buildMode } = useApps();
-  const [searchParams] = useSearchParams();
+  const filters = useDashboardFilters();
   const [keyMetricToShow, setKeyMetricToShow] = useState<"users" | "sessions" | "events">("users");
 
   const { startDateIso, endDateIso, granularity } = useAtomValue(dateFilterValuesAtom);
-  const countryCode = searchParams.get("countryCode") || "";
-  const appVersion = searchParams.get("appVersion") || "";
-  const eventName = searchParams.get("eventName") || "";
-  const osName = searchParams.get("osName") || "";
   const chartRange = alignToPeriods(startDateIso, endDateIso, granularity);
 
   const { isLoading, isError, data, refetch } = useQuery({
@@ -59,10 +55,7 @@ export function MainChartWidget(props: Props) {
       props.appId,
       chartRange.startDateIso,
       chartRange.endDateIso,
-      countryCode,
-      appVersion,
-      eventName,
-      osName,
+      filters,
     ],
     queryFn: () =>
       periodicStats({
@@ -71,10 +64,7 @@ export function MainChartWidget(props: Props) {
         startDate: chartRange.startDateIso,
         endDate: chartRange.endDateIso,
         granularity,
-        countryCode,
-        appVersion,
-        eventName,
-        osName,
+        ...filters,
       }),
     staleTime: 10000,
     enabled: !!startDateIso && !!endDateIso && !!granularity,

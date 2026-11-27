@@ -1,9 +1,9 @@
 import { useApps } from "@features/apps";
 import { useQuery } from "@tanstack/react-query";
 import { useAtomValue } from "jotai";
-import { useSearchParams } from "react-router-dom";
 import { dateFilterValuesAtom } from "../../../atoms/date-atoms";
 import { keyMetrics } from "../query";
+import { useDashboardFilters } from "../use-dashboard-filters";
 import { Metric } from "./Metric";
 import { KeyMetricsContainer } from "./MetricsContainer";
 
@@ -15,12 +15,8 @@ type Props = {
 
 export function KeyMetrics(props: Props) {
   const { buildMode } = useApps();
-  const [searchParams] = useSearchParams();
+  const filters = useDashboardFilters();
   const { startDateIso, endDateIso, granularity } = useAtomValue(dateFilterValuesAtom);
-  const countryCode = searchParams.get("countryCode") || "";
-  const appVersion = searchParams.get("appVersion") || "";
-  const eventName = searchParams.get("eventName") || "";
-  const osName = searchParams.get("osName") || "";
 
   const {
     isLoading,
@@ -33,10 +29,7 @@ export function KeyMetrics(props: Props) {
       props.appId,
       startDateIso,
       endDateIso,
-      countryCode,
-      appVersion,
-      eventName,
-      osName,
+      filters,
     ],
     queryFn: () =>
       keyMetrics({
@@ -45,10 +38,7 @@ export function KeyMetrics(props: Props) {
         startDate: startDateIso,
         endDate: endDateIso,
         granularity,
-        countryCode,
-        appVersion,
-        eventName,
-        osName,
+        ...filters,
       }),
     staleTime: 10000,
     enabled: !!startDateIso && !!endDateIso && !!granularity,

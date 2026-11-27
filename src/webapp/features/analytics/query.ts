@@ -17,6 +17,7 @@ export type QueryParams = {
   osName?: string;
   eventName?: string;
   appVersion?: string;
+  language?: string;
 };
 
 export type TopNQueryChildrenProps = {
@@ -56,6 +57,14 @@ export function topAppBuildNumbers(params: QueryParams): Promise<TopNItem[]> {
 
 export function topDeviceModels(params: QueryParams): Promise<TopNItem[]> {
   return api.get<TopNItem[]>(`/_stats/top-devicemodels`, params);
+}
+
+export function topLanguages(params: QueryParams): Promise<TopNItem[]> {
+  return api.get<TopNItem[]>(`/_stats/top-languages`, params);
+}
+
+export function topLocales(params: QueryParams): Promise<TopNItem[]> {
+  return api.get<TopNItem[]>(`/_stats/top-locales`, params);
 }
 
 export type KeyMetrics = {

@@ -31,6 +31,9 @@ FROM (
         {% if app_version %}
         AND app_version = '{{app_version}}'
         {% endif %}
+        {% if language %}
+        AND substring(locale, 1, 2) = '{{language}}'
+        {% endif %}
     ) LEFT ARRAY JOIN string_arr
 ) LEFT ARRAY JOIN numeric_arr
 GROUP BY StringKey, StringValue, NumericKey

@@ -2,9 +2,9 @@ import { useApps } from "@features/apps";
 import { useQuery } from "@tanstack/react-query";
 import { useAtomValue } from "jotai";
 import { useState } from "react";
-import { useSearchParams } from "react-router-dom";
 import { dateFilterValuesAtom } from "../../../atoms/date-atoms";
 import { topScreenViewedProps } from "../query";
+import { useDashboardFilters } from "../use-dashboard-filters";
 import { TopNChart } from "./TopNChart";
 import { TopNTitle } from "./TopNTitle";
 
@@ -16,13 +16,10 @@ type AggregateValueName = "events" | "sum" | "median" | "min" | "max";
 
 export function TopScreenViewedProps(props: Props) {
   const { buildMode } = useApps();
-  const [searchParams] = useSearchParams();
+  const filters = useDashboardFilters();
   const { startDateIso, endDateIso, granularity } = useAtomValue(dateFilterValuesAtom);
 
-  const countryCode = searchParams.get("countryCode") || "";
-  const appVersion = searchParams.get("appVersion") || "";
   const eventName = "Screen Viewed";
-  const osName = searchParams.get("osName") || "";
 
   const [selectedNumericKey, setSelectedNumericKey] = useState<[AggregateValueName, string | undefined]>([
     "events",
@@ -41,9 +38,7 @@ export function TopScreenViewedProps(props: Props) {
       props.appId,
       startDateIso,
       endDateIso,
-      countryCode,
-      appVersion,
-      osName,
+      filters,
     ],
     queryFn: () =>
       topScreenViewedProps({
@@ -52,9 +47,7 @@ export function TopScreenViewedProps(props: Props) {
         startDate: startDateIso,
         endDate: endDateIso,
         granularity,
-        countryCode,
-        appVersion,
-        osName,
+        ...filters,
       }),
     staleTime: 10000,
     enabled: !!startDateIso && !!endDateIso && !!granularity,

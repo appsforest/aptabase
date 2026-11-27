@@ -44,6 +44,7 @@ vi.mock("./dashboard/AppShareInfo", () => ({ AppShareInfo: () => null }));
 vi.mock("./dashboard/CountryWidget", () => ({ CountryWidget: () => null }));
 vi.mock("./dashboard/DevicesWidget", () => ({ DeviceModelsWidget: () => null }));
 vi.mock("./dashboard/EventWidget", () => ({ EventWidget: () => null }));
+vi.mock("./dashboard/LanguageWidget", () => ({ LanguageWidget: () => null }));
 vi.mock("./dashboard/OSWidget", () => ({ OSWidget: () => null }));
 vi.mock("./dashboard/OnboardingDashboard", () => ({ OnboardingDashboard: () => <p>onboarding</p> }));
 vi.mock("./dashboard/ScreenViewedWidget", () => ({ ScreenViewedWidget: () => null }));

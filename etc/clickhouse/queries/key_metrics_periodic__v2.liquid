@@ -34,6 +34,9 @@ AND device_model = '{{device_model}}'
 {% if app_version %}
 AND app_version = '{{app_version}}'
 {% endif %}
+{% if language %}
+AND substring(locale, 1, 2) = '{{language}}'
+{% endif %}
 GROUP by Period
 ORDER BY Period ASC
 WITH FILL

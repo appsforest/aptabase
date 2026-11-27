@@ -22,6 +22,7 @@ import { AppShareInfo } from "./dashboard/AppShareInfo";
 import { CountryWidget } from "./dashboard/CountryWidget";
 import { DeviceModelsWidget } from "./dashboard/DevicesWidget";
 import { EventWidget } from "./dashboard/EventWidget";
+import { LanguageWidget } from "./dashboard/LanguageWidget";
 import { OSWidget } from "./dashboard/OSWidget";
 import { OnboardingDashboard } from "./dashboard/OnboardingDashboard";
 import { ScreenViewedWidget } from "./dashboard/ScreenViewedWidget";
@@ -175,7 +176,7 @@ function AppDashboard({ app }: { app: Application }) {
         );
       case "screen-viewed":
         return (
-          <LazyLoad key={widgetId} className="col-span-3 md:col-span-2">
+          <LazyLoad key={widgetId} className="col-span-3 md:col-span-1">
             <WidgetContainer
               widgetConfig={widget}
               widgetName={widget?.title ?? "Screen Viewed"}
@@ -222,6 +223,19 @@ function AppDashboard({ app }: { app: Application }) {
               className="h-full"
             >
               <DeviceModelsWidget {...props} />
+            </WidgetContainer>
+          </LazyLoad>
+        );
+      case "languages":
+        return (
+          <LazyLoad key={widgetId} className="col-span-3 md:col-span-1">
+            <WidgetContainer
+              widgetConfig={widget}
+              widgetName={widget?.title ?? "Languages"}
+              onToggleMinimize={() => toggleMinimize(widgetId)}
+              className="h-full"
+            >
+              <LanguageWidget {...props} />
             </WidgetContainer>
           </LazyLoad>
         );

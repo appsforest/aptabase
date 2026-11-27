@@ -14,6 +14,7 @@ type WidgetType =
   | "events"
   | "app-versions"
   | "device-models"
+  | "languages"
   | "world-map";
 
 const userDefinedWidgetTypes: WidgetType[] = ["custom-events-chart"];
@@ -59,11 +60,19 @@ export const DEFAULT_WIDGETS_CONFIG: SingleWidgetConfig[] = [
     isDefined: true,
   },
   {
+    id: "language",
+    title: "Languages",
+    type: "languages",
+    isMinimized: false,
+    orderIndex: 4,
+    isDefined: true,
+  },
+  {
     id: "country",
     title: "Countries",
     type: "countries",
     isMinimized: false,
-    orderIndex: 4,
+    orderIndex: 5,
     isDefined: true,
   },
   {
@@ -71,7 +80,7 @@ export const DEFAULT_WIDGETS_CONFIG: SingleWidgetConfig[] = [
     title: "World Map",
     type: "world-map",
     isMinimized: false,
-    orderIndex: 5,
+    orderIndex: 6,
     isDefined: true,
   },
   {
@@ -79,7 +88,7 @@ export const DEFAULT_WIDGETS_CONFIG: SingleWidgetConfig[] = [
     title: "App Versions",
     type: "app-versions",
     isMinimized: false,
-    orderIndex: 6,
+    orderIndex: 7,
     isDefined: true,
   },
   {
@@ -87,7 +96,7 @@ export const DEFAULT_WIDGETS_CONFIG: SingleWidgetConfig[] = [
     title: "Operating Systems",
     type: "operating-systems",
     isMinimized: false,
-    orderIndex: 7,
+    orderIndex: 8,
     isDefined: true,
   },
   {
@@ -95,7 +104,7 @@ export const DEFAULT_WIDGETS_CONFIG: SingleWidgetConfig[] = [
     title: "Device Models",
     type: "device-models",
     isMinimized: false,
-    orderIndex: 8,
+    orderIndex: 9,
     isDefined: true,
   },
   {
@@ -125,6 +134,23 @@ const EMPTY_CUSTOM_EVENTS_CHART_WIDGET: SingleWidgetConfig<EventsChartWidgetConf
   supportsRemove: true,
 };
 
+// Dashboards saved before a widget was added wouldn't show it otherwise. It's placed right
+// after the widget it follows by default: sharing its orderIndex, the stable sort keeps it next.
+const withMissingDefaultWidgets = (widgets: SingleWidgetConfig[]): SingleWidgetConfig[] => {
+  const result = [...widgets];
+  DEFAULT_WIDGETS_CONFIG.forEach((widget, index) => {
+    if (userDefinedWidgetTypes.includes(widget.type) || result.some((w) => w.id === widget.id)) return;
+
+    const previousIndex = result.findIndex((w) => w.id === DEFAULT_WIDGETS_CONFIG[index - 1]?.id);
+    if (previousIndex === -1) {
+      result.push(widget);
+    } else {
+      result.splice(previousIndex + 1, 0, { ...widget, orderIndex: result[previousIndex].orderIndex });
+    }
+  });
+  return result;
+};
+
 localStorage.removeItem("dashboard_widgets");
 
 const initialWidgetsValue = JSON.parse(localStorage.getItem("dashboard_widgets_map") ?? "null");
@@ -134,7 +160,7 @@ export const getDashboardWidgetsForAppAtom = atom((get) => {
   const widgets = get(getDashboardWidgetAtom);
   const getWidgetsForApp = (appId: string) => {
     const widgetWithAppId = widgets?.[appId];
-    return widgetWithAppId ?? DEFAULT_WIDGETS_CONFIG;
+    return widgetWithAppId ? withMissingDefaultWidgets(widgetWithAppId) : DEFAULT_WIDGETS_CONFIG;
   };
   return getWidgetsForApp;
 });
@@ -169,7 +195,9 @@ export const dashboardWidgetsAtom = atom<null, [UpdateDashboardWidgetsAction], v
   (get, set, action) => {
     const widgetsConfig = get(getDashboardWidgetAtom);
     const mapResult = widgetsConfig ?? {};
-    const widgetsConfigArray: SingleWidgetConfig[] = mapResult[action.appId] ?? DEFAULT_WIDGETS_CONFIG;
+    const widgetsConfigArray: SingleWidgetConfig[] = withMissingDefaultWidgets(
+      mapResult[action.appId] ?? DEFAULT_WIDGETS_CONFIG
+    );
 
     const result = produce(widgetsConfigArray, (draft) => {
       let widgetIndex = draft.findIndex((w) => w.id === action.widgetId);

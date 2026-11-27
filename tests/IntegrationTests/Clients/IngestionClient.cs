@@ -10,6 +10,7 @@ public class IngestionClient
     private readonly string _ipAddress;
     private readonly string _appKey;
     private string? _sessionId = "";
+    private string? _locale;
 
     // Use this constructor to avoid rate limiting
     public IngestionClient(HttpClient client, string appKey)
@@ -35,6 +36,11 @@ public class IngestionClient
     public void SetSessionId(string? value)
     {
         _sessionId = value;
+    }
+
+    public void SetLocale(string? value)
+    {
+        _locale = value;
     }
 
     public async Task<HttpStatusCode> TrackEvent(DateTime timestamp, string eventName, object? props)
@@ -79,6 +85,7 @@ public class IngestionClient
                 osName = "macOS",
                 osVersion = "13.5",
                 appVersion = "1.0.0",
+                locale = _locale,
                 sdkVersion = "aptabase-swift@0.0.0"
             },
             props

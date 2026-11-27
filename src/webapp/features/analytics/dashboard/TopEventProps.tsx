@@ -2,9 +2,9 @@ import { useApps } from "@features/apps";
 import { useQuery } from "@tanstack/react-query";
 import { useAtomValue } from "jotai";
 import { Fragment, useState } from "react";
-import { useSearchParams } from "react-router-dom";
 import { dateFilterValuesAtom } from "../../../atoms/date-atoms";
 import { topEventProps } from "../query";
+import { useDashboardFilters } from "../use-dashboard-filters";
 import { TopNChart } from "./TopNChart";
 import { TopNTitle } from "./TopNTitle";
 
@@ -16,13 +16,8 @@ type AggregateValueName = "events" | "sum" | "median" | "min" | "max";
 
 export function TopEventProps(props: Props) {
   const { buildMode } = useApps();
-  const [searchParams] = useSearchParams();
+  const filters = useDashboardFilters();
   const { startDateIso, endDateIso, granularity } = useAtomValue(dateFilterValuesAtom);
-
-  const countryCode = searchParams.get("countryCode") || "";
-  const appVersion = searchParams.get("appVersion") || "";
-  const eventName = searchParams.get("eventName") || "";
-  const osName = searchParams.get("osName") || "";
 
   const [stringKeyIndex, setStringKeyIndex] = useState(0);
   const [selectedNumericKey, setSelectedNumericKey] = useState<[AggregateValueName, string | undefined]>([
@@ -42,10 +37,7 @@ export function TopEventProps(props: Props) {
       props.appId,
       startDateIso,
       endDateIso,
-      countryCode,
-      appVersion,
-      eventName,
-      osName,
+      filters,
     ],
     queryFn: () =>
       topEventProps({
@@ -54,10 +46,7 @@ export function TopEventProps(props: Props) {
         startDate: startDateIso,
         endDate: endDateIso,
         granularity,
-        countryCode,
-        appVersion,
-        eventName,
-        osName,
+        ...filters,
       }),
     staleTime: 10000,
     enabled: !!startDateIso && !!endDateIso && !!granularity,
@@ -76,7 +65,7 @@ export function TopEventProps(props: Props) {
     return (
       <>
         <div className="flex justify-between">
-          <TopNTitle backProperty="eventName">{eventName}</TopNTitle>
+          <TopNTitle backProperty="eventName">{filters.eventName}</TopNTitle>
           <NumericKeySelector numericKeys={numericKeys} onChange={setSelectedNumericKey} />
         </div>
         <div className="flex justify-center items-center mt-20">
@@ -121,7 +110,7 @@ export function TopEventProps(props: Props) {
     <TopNChart
       id={key}
       key={key}
-      title={<TopNTitle backProperty="eventName">{eventName}</TopNTitle>}
+      title={<TopNTitle backProperty="eventName">{filters.eventName}</TopNTitle>}
       keyLabel={<StringKeySelector stringKeys={stringKeys} onChangeIndex={setStringKeyIndex} />}
       valueLabel={
         numericKeys.length === 0 ? (

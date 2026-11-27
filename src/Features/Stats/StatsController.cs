@@ -132,6 +132,7 @@ public record QueryArgs
     public string? DeviceModel { get; set; }
     public string? EventName { get; set; }
     public string? AppVersion { get; set; }
+    public string? Language { get; set; }
 
     public QueryArgs CloneToPreviousInterval()
     {
@@ -160,6 +161,7 @@ public record QueryArgs
             OsName = OsName,
             EventName = EventName,
             AppVersion = AppVersion,
+            Language = Language,
         };
     }
 }
@@ -177,6 +179,7 @@ public class QueryParams : IAppScopedRequest
     public string? EventName { get; set; }
     public string? AppVersion { get; set; }
     public string? DeviceModel { get; set; }
+    public string? Language { get; set; }
 
     public QueryArgs Parse()
     {
@@ -198,6 +201,7 @@ public class QueryParams : IAppScopedRequest
             DeviceModel = DeviceModel,
             EventName = EventName,
             AppVersion = AppVersion,
+            Language = Language,
         };
     }
 }
@@ -264,6 +268,19 @@ public class StatsController : Controller
         return await TopN("app_build_number", body.Granularity ?? GranularityEnum.Hour, TopNValue.UniqueSessions, body, cancellationToken);
     }
 
+    [HttpGet("/api/_stats/top-languages")]
+    public async Task<IActionResult> TopLanguages([FromQuery] QueryParams body, CancellationToken cancellationToken)
+    {
+        // Locales are stored lowercased and always start with a 2-letter language code
+        return await TopN("substring(locale, 1, 2)", body.Granularity ?? GranularityEnum.Hour, TopNValue.UniqueSessions, body, cancellationToken);
+    }
+
+    [HttpGet("/api/_stats/top-locales")]
+    public async Task<IActionResult> TopLocales([FromQuery] QueryParams body, CancellationToken cancellationToken)
+    {
+        return await TopN("locale", body.Granularity ?? GranularityEnum.Hour, TopNValue.UniqueSessions, body, cancellationToken);
+    }
+
     [HttpGet("/api/_stats/metrics")]
     public async Task<IActionResult> KeyMetrics([FromQuery] QueryParams body, CancellationToken cancellationToken)
     {
@@ -293,6 +310,7 @@ public class StatsController : Controller
             app_version = query.AppVersion,
             country_code = query.CountryCode,
             device_model = query.DeviceModel,
+            language = query.Language,
         }, cancellationToken);
 
         return Ok(rows);
@@ -312,6 +330,7 @@ public class StatsController : Controller
             app_version = query.AppVersion,
             country_code = query.CountryCode,
             device_model = query.DeviceModel,
+            language = query.Language,
         }, cancellationToken);
 
         return Ok(rows);
@@ -399,6 +418,7 @@ public class StatsController : Controller
             app_version = args.AppVersion,
             country_code = args.CountryCode,
             device_model = args.DeviceModel,
+            language = args.Language,
         }, cancellationToken);
     }
 
@@ -417,6 +437,7 @@ public class StatsController : Controller
             app_version = query.AppVersion,
             country_code = query.CountryCode,
             device_model = query.DeviceModel,
+            language = query.Language,
         }, cancellationToken);
 
         return Ok(rows);
